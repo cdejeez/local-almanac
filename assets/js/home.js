@@ -3,8 +3,7 @@
   var LA = window.LA, $ = function (id) { return document.getElementById(id); };
   var t = LA.today();
 
-  $('heroTopo').innerHTML = LA.topo('almanac-hero', 96, 64, 22);
-  $('heroDate').textContent = 'Today · ' + ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][t.getDay()] + ' ' + LA.fmtDay(t, true) + ' · 47.27°N 11.39°E and beyond';
+  $('heroDate').textContent = 'Today · ' + ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][t.getDay()] + ' ' + LA.fmtDay(t, true) + ' · what’s on, and what’s next';
 
   Promise.all([LA.load('events'), LA.load('stays')]).then(function (res) {
     var data = res[0], stays = res[1].stays, evs = data.events;
@@ -53,6 +52,21 @@
         '<ul>' + show.map(function (e) { return '<li>' + LA.esc(e.name) + '</li>'; }).join('') + '</ul></a>';
     }).join('');
 
+    /* two-stop trips, soonest first */
+    var routes = (data.routes || []).map(function (r) {
+      var stops = r.stops.map(function (k) { return byId[k]; }).filter(Boolean);
+      var first = stops.reduce(function (m, e) { return e._st.span && (!m || e._st.span.start < m) ? e._st.span.start : m; }, null);
+      return { r: r, stops: stops, first: first };
+    }).sort(function (a, b) { return (a.first || 9e15) - (b.first || 9e15); });
+    $('routes').innerHTML = routes.map(function (x) {
+      var thumbs = x.stops.slice(0, 3).map(function (e) { return LA.poster(e, data, { title: false, right: '' }); }).join('');
+      return '<article class="route reveal"><div class="route-thumbs">' + thumbs + '</div>' +
+        '<div><div class="route-when">' + LA.esc(x.r.when) + '</div><h3>' + LA.esc(x.r.title) + '</h3></div>' +
+        '<ol class="route-stops">' + x.stops.map(function (e) {
+          return '<li><a href="event.html?id=' + e.id + '">' + LA.esc(e.name) + '</a><small>' + LA.esc(e.city + ' · ' + LA.dateLine(e, e._st)) + '</small></li>';
+        }).join('') + '</ol><p>' + LA.esc(x.r.note) + '</p></article>';
+    }).join('');
+
     /* the local way */
     var famous = evs.filter(function (e) { return e.who === 'both' && e.localTip; })
       .sort(function (a, b) { return (a._st.span ? a._st.span.start : 9e15) - (b._st.span ? b._st.span.start : 9e15); }).slice(0, 6);
@@ -65,7 +79,7 @@
     var order = function (s) { var e = byId[s.events[0]]; return e && e._st.span ? e._st.span.start : 9e15; };
     $('staysTeaser').innerHTML = stays.slice().sort(function (a, b) { return order(a) - order(b); }).slice(0, 3).map(function (s) {
       var e = byId[s.events[0]];
-      return '<a class="stay-card reveal" href="stays.html#' + s.id + '">' + LA.poster({ id: s.id, type: e.type, lat: e.lat, lng: e.lng, name: s.title }, data, { tag: '<span class="tag">' + LA.esc(s.length) + '</span>', title: false }) +
+      return '<a class="stay-card reveal" href="stays.html#' + s.id + '">' + LA.poster({ id: s.id, type: e.type, image: s.image, name: s.title }, data, { tag: '<span class="tag">' + LA.esc(s.length) + '</span>', right: '', title: false }) +
         '<div class="card-body"><span class="kicker">' + LA.esc(s.place) + ' · ' + LA.esc(s.when) + '</span><h3>' + LA.esc(s.title) + '</h3><p class="card-why">' + LA.esc(s.pitch) + '</p></div></a>';
     }).join('');
 

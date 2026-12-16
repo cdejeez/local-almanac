@@ -1,110 +1,204 @@
 {
-  "stays": [
-    {
-      "id": "vienna-ball-season",
-      "title": "A winter of waltzes",
-      "place": "Vienna, Austria",
-      "when": "Mid-January to late February",
-      "length": "4–6 weeks",
-      "pitch": "Ball season turns the city's palaces into dance halls for six weeks, and the Viennese go to several. Stay long enough to have a ball of your own, a regular coffee house and a standing-room habit at the opera.",
-      "base": [
-        ["Neubau (7th)", "Design shops, Spittelberg's lanes, and more cafés to work from than you'll get through."],
-        ["Wieden (4th)", "Quiet streets near the Naschmarkt, a short walk to the opera and the Musikverein."],
-        ["Josefstadt (8th)", "The old-Vienna district: theatres, small restaurants, and locals who've lived there for decades."]
-      ],
-      "rhythm": "Work mornings in a coffee house, afternoons on calls, and two or three ball nights a week once the season peaks.",
-      "tips": [
-        "Book a few waltz lessons at a dance school in your first week. You'll want the left turn before your first ball.",
-        "Rent evening wear in Vienna rather than flying it in. Ball-dress rental is a normal thing here.",
-        "The coffee house is an office: order a Melange and nobody will rush you, however long you stay.",
-        "Standing-room tickets at the State Opera cost a fraction of a seat. Queue, tie a scarf to the rail to hold your spot, and go back to it at curtain up.",
-        "Shops close on Sundays in Austria. Do your food shopping on Saturday."
-      ],
-      "events": ["philharmonic-ball", "kaffeesiederball", "ball-of-sciences", "opera-ball"]
-    },
-    {
-      "id": "alpine-autumn",
-      "title": "Cattle-drive September",
-      "place": "Tyrol, Austria and the Bavarian Alps",
-      "when": "Early September to early October",
-      "length": "4 weeks",
-      "pitch": "Every Saturday a different valley brings its herds down from the summer pastures in flower crowns. Weekdays, the mountains are yours: warm afternoons, emptying trails and huts serving the last of the season.",
-      "base": [
-        ["Innsbruck", "A real city with fast trains into every valley, and the Nordkette above town for lunch-break hikes."],
-        ["A Wildschönau or Alpbachtal village", "Slower and closer to the drives: you'll hear the cowbells from your desk."],
-        ["Munich", "If you need a city base. Most Tyrolean drives are under two hours away, and Oktoberfest opens late in the month."]
-      ],
-      "rhythm": "Work Monday to Friday, hike a weekday afternoon or two, and spend every Saturday at a different valley's Almabtrieb.",
-      "tips": [
-        "Most drives happen on Saturdays, and several valleys hold more than one. Line up a different village each weekend.",
-        "Dates depend on the weather on the alp and are often confirmed only days before. Follow the village tourism pages.",
-        "Many Tyrolean regions give overnight guests a guest card with buses or lifts included. Ask your host.",
-        "Mountain huts start closing for the season in early October. Do the big hikes first.",
-        "Pack layers: mornings in the valley can be close to freezing, afternoons warm."
-      ],
-      "events": ["viehscheid-bad-hindelang", "almabtrieb-auffach", "almabtrieb-reith", "almabtrieb-fuegen", "almabtrieb-soell", "almabtrieb-koenigssee", "oktoberfest", "wiener-wiesn"]
-    },
-    {
-      "id": "advent-alps",
-      "title": "Advent, the slow way",
-      "place": "Munich, Salzburg and the lakes",
-      "when": "Mid-November to Christmas",
-      "length": "4–6 weeks",
-      "pitch": "Visitors do the Christmas markets in a weekend. Stay through Advent and they become your evening routine: a different square each night, a lake market at the weekend, and the quiet that falls over the Alps before Christmas.",
-      "base": [
-        ["Munich", "Tollwood, the medieval market and the old town markets, plus fast trains to Salzburg and the lakes."],
-        ["Salzburg", "Small enough to walk everywhere, with Hellbrunn and the Wolfgangsee villages a bus ride away."]
-      ],
-      "rhythm": "Work until dark (around half past four), then the markets. Weekends for a lake or island market.",
-      "tips": [
-        "Go on weekday evenings. Weekends bring coach tours and the queues double.",
-        "Mulled wine comes with a deposit on the mug. Return it for the money back, or keep it as a souvenir.",
-        "The Fraueninsel market only runs on the first two Advent weekends. Plan around it.",
-        "Early December brings the Krampus runs in Alpine towns: loud, smoky and very local.",
-        "From the 24th to the 26th almost everything closes. Stock up, or be invited somewhere."
-      ],
-      "events": ["tollwood-winter", "munich-medieval-market", "christkindlmarkt-marienplatz", "fraueninsel-market", "salzburg-christkindlmarkt", "hellbrunn-adventzauber", "wolfgangsee-advent", "spittelberg-market"]
-    },
-    {
-      "id": "greek-august",
-      "title": "Panigiri season",
-      "place": "The Greek islands",
-      "when": "Late July to the end of August",
-      "length": "4–5 weeks",
-      "pitch": "In August, Greek villages take turns throwing a feast for their saint: long tables in the square, a live band and dancing until dawn. Stay on one island for a month and you'll be at several, invited to some.",
-      "base": [
-        ["Ikaria", "Famous for its panigiria and a village rhythm that runs late into the night."],
-        ["A mountain village rather than the port", "Wherever you go, base yourself inland. That's where the feasts are."]
-      ],
-      "rhythm": "Work early while it's cool, swim at midday, rest in the afternoon, and feast at night.",
-      "tips": [
-        "Ferries and rooms book out around 15 August. Book both months ahead.",
-        "Ask at the kafeneio which villages are celebrating this week. Few of these dates are listed online.",
-        "Panigiria start late and run until dawn. Nap in the afternoon.",
-        "Bring cash, and dress respectfully for the church part of the evening.",
-        "Test the internet before you commit to a month. Island connections vary a lot between villages."
-      ],
-      "events": ["panigiri-15-august"]
-    },
-    {
-      "id": "quezon-may",
-      "title": "Fiesta month",
-      "place": "Quezon, Philippines",
-      "when": "May",
-      "length": "4 weeks",
-      "pitch": "May is fiesta month across the Philippines: Flores de Mayo processions, Santacruzan parades and town feasts every weekend. In Quezon it builds to Pahiyas, when Lucban dresses its houses in rice wafers and fruit.",
-      "base": [
-        ["Lucban", "Right in it. Families open their homes during the fiesta, so stay with one if you can."],
-        ["Lucena", "The provincial capital, with more places to stay and short rides to Lucban and Tayabas."]
-      ],
-      "rhythm": "Work early before the heat, and spend the weekends at different town fiestas.",
-      "tips": [
-        "Stay in Lucban the night before Pahiyas. Traffic from Manila on the day is heavy.",
-        "Eat pancit habhab the Lucban way: off a banana leaf, no cutlery.",
-        "Lucban longganisa, garlicky and sour, is the thing to take home.",
-        "May is the hot, dry month before the rains. Plan outdoor things for early morning."
-      ],
-      "events": ["pahiyas"]
-    }
-  ]
+ "stays": [
+  {
+   "id": "vienna-ball-season",
+   "title": "A winter of waltzes",
+   "place": "Vienna, Austria",
+   "when": "Mid-January to late February",
+   "length": "4–6 weeks",
+   "pitch": "Ball season turns the city's palaces into dance halls for six weeks, and the Viennese go to several. Stay long enough to have a ball of your own, a regular coffee house and a standing-room habit at the opera.",
+   "base": [
+    [
+     "Neubau (7th)",
+     "Design shops, Spittelberg's lanes, and more cafés to work from than you'll get through."
+    ],
+    [
+     "Wieden (4th)",
+     "Quiet streets near the Naschmarkt, a short walk to the opera and the Musikverein."
+    ],
+    [
+     "Josefstadt (8th)",
+     "The old-Vienna district: theatres, small restaurants, and locals who've lived there for decades."
+    ]
+   ],
+   "rhythm": "Work mornings in a coffee house, afternoons on calls, and two or three ball nights a week once the season peaks.",
+   "tips": [
+    "Book a few waltz lessons at a dance school in your first week. You'll want the left turn before your first ball.",
+    "Rent evening wear in Vienna rather than flying it in. Ball-dress rental is a normal thing here.",
+    "The coffee house is an office: order a Melange and nobody will rush you, however long you stay.",
+    "Standing-room tickets at the State Opera cost a fraction of a seat. Queue, tie a scarf to the rail to hold your spot, and go back to it at curtain up.",
+    "Shops close on Sundays in Austria. Do your food shopping on Saturday."
+   ],
+   "events": [
+    "philharmonic-ball",
+    "kaffeesiederball",
+    "ball-of-sciences",
+    "opera-ball"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1575448913281-98e9e5d3f193?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Preillumination SeTh",
+    "creditUrl": "https://unsplash.com/photos/man-wearing-balck-suit-jacket-and-woman-wearing-red-dress-dancing-cNlQpTstCK8",
+    "caption": "Dancing"
+   }
+  },
+  {
+   "id": "alpine-autumn",
+   "title": "Cattle-drive September",
+   "place": "Tyrol, Austria and the Bavarian Alps",
+   "when": "Early September to early October",
+   "length": "4 weeks",
+   "pitch": "Every Saturday a different valley brings its herds down from the summer pastures in flower crowns. Weekdays, the mountains are yours: warm afternoons, emptying trails and huts serving the last of the season.",
+   "base": [
+    [
+     "Innsbruck",
+     "A real city with fast trains into every valley, and the Nordkette above town for lunch-break hikes."
+    ],
+    [
+     "A Wildschönau or Alpbachtal village",
+     "Slower and closer to the drives: you'll hear the cowbells from your desk."
+    ],
+    [
+     "Munich",
+     "If you need a city base. Most Tyrolean drives are under two hours away, and Oktoberfest opens late in the month."
+    ]
+   ],
+   "rhythm": "Work Monday to Friday, hike a weekday afternoon or two, and spend every Saturday at a different valley's Almabtrieb.",
+   "tips": [
+    "Most drives happen on Saturdays, and several valleys hold more than one. Line up a different village each weekend.",
+    "Dates depend on the weather on the alp and are often confirmed only days before. Follow the village tourism pages.",
+    "Many Tyrolean regions give overnight guests a guest card with buses or lifts included. Ask your host.",
+    "Mountain huts start closing for the season in early October. Do the big hikes first.",
+    "Pack layers: mornings in the valley can be close to freezing, afternoons warm."
+   ],
+   "events": [
+    "viehscheid-bad-hindelang",
+    "almabtrieb-auffach",
+    "almabtrieb-reith",
+    "almabtrieb-fuegen",
+    "almabtrieb-soell",
+    "almabtrieb-koenigssee",
+    "oktoberfest",
+    "wiener-wiesn"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1633616114564-3e39b8845c52?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Sergio Zhukov",
+    "creditUrl": "https://unsplash.com/photos/a-cow-with-a-wreath-of-flowers-on-its-head-UsEearXWyDw",
+    "caption": "A cow crowned with flowers for the walk home"
+   }
+  },
+  {
+   "id": "advent-alps",
+   "title": "Advent, the slow way",
+   "place": "Munich, Salzburg and the lakes",
+   "when": "Mid-November to Christmas",
+   "length": "4–6 weeks",
+   "pitch": "Visitors do the Christmas markets in a weekend. Stay through Advent and they become your evening routine: a different square each night, a lake market at the weekend, and the quiet that falls over the Alps before Christmas.",
+   "base": [
+    [
+     "Munich",
+     "Tollwood, the medieval market and the old town markets, plus fast trains to Salzburg and the lakes."
+    ],
+    [
+     "Salzburg",
+     "Small enough to walk everywhere, with Hellbrunn and the Wolfgangsee villages a bus ride away."
+    ]
+   ],
+   "rhythm": "Work until dark (around half past four), then the markets. Weekends for a lake or island market.",
+   "tips": [
+    "Go on weekday evenings. Weekends bring coach tours and the queues double.",
+    "Mulled wine comes with a deposit on the mug. Return it for the money back, or keep it as a souvenir.",
+    "The Fraueninsel market only runs on the first two Advent weekends. Plan around it.",
+    "Early December brings the Krampus runs in Alpine towns: loud, smoky and very local.",
+    "From the 24th to the 26th almost everything closes. Stock up, or be invited somewhere."
+   ],
+   "events": [
+    "tollwood-winter",
+    "munich-medieval-market",
+    "christkindlmarkt-marienplatz",
+    "fraueninsel-market",
+    "salzburg-christkindlmarkt",
+    "hellbrunn-adventzauber",
+    "wolfgangsee-advent",
+    "spittelberg-market"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1761273075373-283827884bb5?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Jeffrey Zhang",
+    "creditUrl": "https://unsplash.com/photos/christmas-market-archway-with-illuminated-building-at-night-ZocPJYse3tI",
+    "caption": "Christmas market archway, Vienna"
+   }
+  },
+  {
+   "id": "greek-august",
+   "title": "Panigiri season",
+   "place": "The Greek islands",
+   "when": "Late July to the end of August",
+   "length": "4–5 weeks",
+   "pitch": "In August, Greek villages take turns throwing a feast for their saint: long tables in the square, a live band and dancing until dawn. Stay on one island for a month and you'll be at several, invited to some.",
+   "base": [
+    [
+     "Ikaria",
+     "Famous for its panigiria and a village rhythm that runs late into the night."
+    ],
+    [
+     "A mountain village rather than the port",
+     "Wherever you go, base yourself inland. That's where the feasts are."
+    ]
+   ],
+   "rhythm": "Work early while it's cool, swim at midday, rest in the afternoon, and feast at night.",
+   "tips": [
+    "Ferries and rooms book out around 15 August. Book both months ahead.",
+    "Ask at the kafeneio which villages are celebrating this week. Few of these dates are listed online.",
+    "Panigiria start late and run until dawn. Nap in the afternoon.",
+    "Bring cash, and dress respectfully for the church part of the evening.",
+    "Test the internet before you commit to a month. Island connections vary a lot between villages."
+   ],
+   "events": [
+    "metamorfosi-ikaria",
+    "panigiri-15-august"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1761774958264-f14d8f88cff5?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Alexandros Giannakakis",
+    "creditUrl": "https://unsplash.com/photos/blurred-motion-of-people-dancing-at-night-r0oCsbcBuC0",
+    "caption": "Dancing at night on Kythira"
+   }
+  },
+  {
+   "id": "quezon-may",
+   "title": "Fiesta month",
+   "place": "Quezon, Philippines",
+   "when": "May",
+   "length": "4 weeks",
+   "pitch": "May is fiesta month across the Philippines: Flores de Mayo processions, Santacruzan parades and town feasts every weekend. In Quezon it builds to Pahiyas, when Lucban dresses its houses in rice wafers and fruit.",
+   "base": [
+    [
+     "Lucban",
+     "Right in it. Families open their homes during the fiesta, so stay with one if you can."
+    ],
+    [
+     "Lucena",
+     "The provincial capital, with more places to stay and short rides to Lucban and Tayabas."
+    ]
+   ],
+   "rhythm": "Work early before the heat, and spend the weekends at different town fiestas.",
+   "tips": [
+    "Stay in Lucban the night before Pahiyas. Traffic from Manila on the day is heavy.",
+    "Eat pancit habhab the Lucban way: off a banana leaf, no cutlery.",
+    "Lucban longganisa, garlicky and sour, is the thing to take home.",
+    "May is the hot, dry month before the rains. Plan outdoor things for early morning."
+   ],
+   "events": [
+    "pahiyas"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1564452879279-03d854bd2401?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Bryan Agua",
+    "creditUrl": "https://unsplash.com/photos/people-dancing-on-street-xVRbR2Wcw_g",
+    "caption": "Sandugo festival, Bohol, Philippines"
+   }
+  }
+ ]
 }

@@ -132,13 +132,30 @@
     return '<span class="tag">' + esc(statusLabel(st)) + '</span>';
   }
   function longest(s) { return Math.max(6, Math.max.apply(null, String(s).split(/\s+/).map(function (w) { return w.length; }))); }
+  function imgOf(ev) { return !ev.image ? null : (typeof ev.image === 'string' ? { src: ev.image } : ev.image); }
   function poster(ev, data, opts) {
     opts = opts || {};
-    var media = ev.image ? '<img src="' + esc(ev.image) + '" alt="" loading="lazy">' : topo(ev.id);
-    return '<div class="poster t-' + ev.type + '">' + media +
-      '<div class="poster-meta">' + (opts.tag || '<span class="tag">' + esc(data.types[ev.type]) + '</span>') +
-      '<span class="tag">' + esc(coords(ev)) + '</span></div>' +
+    var im = imgOf(ev);
+    var media = im ? '<img src="' + esc(im.src) + '" alt="' + esc(im.caption || '') + '" loading="lazy" decoding="async">' : topo(ev.id);
+    var right = opts.right != null ? opts.right : (data.types[ev.type] ? '<span class="tag">' + esc(data.types[ev.type]) + '</span>' : '');
+    return '<div class="poster t-' + ev.type + (im ? ' has-photo' : '') + '">' + media +
+      '<div class="poster-meta">' + (opts.tag || '') + right + '</div>' +
       (opts.title === false ? '' : '<div class="poster-title" style="--len:' + longest(ev.name) + '">' + esc(ev.name) + '</div>') + '</div>';
+  }
+  function credit(im) {
+    if (!im || !im.credit) return '';
+    return 'Photo: <a href="' + esc(im.creditUrl || '#') + '" target="_blank" rel="noopener">' + esc(im.credit) + '</a> / Unsplash';
+  }
+  function bookingSummary(ev) {
+    var b = ev.booking;
+    if (b) {
+      var head = b.tickets === 'Needed' ? 'Tickets needed' : b.tickets === 'Some parts' ? 'Some parts ticketed' : 'No tickets needed';
+      var price = (b.price || '').split(/[;.(]/)[0].trim();
+      return '<b>' + head + '</b>' + (price ? ' · ' + esc(price.length > 46 ? price.slice(0, 44) + '…' : price) : '');
+    }
+    if (ev.cost === 'free') return '<b>Free</b> · no tickets needed';
+    if (ev.cost === 'ticketed') return '<b>Tickets needed</b>';
+    return '<b>Free entry</b> · some parts ticketed';
   }
   function card(ev, data, t) {
     var st = status(ev, t);
@@ -146,10 +163,11 @@
       poster(ev, data, { tag: stateTag(st) }) +
       '<div class="card-body">' +
       '<div class="card-date">' + esc(dateLine(ev, st)) + '</div>' +
-      '<div class="card-place">' + esc(ev.place) + ' · ' + esc(ev.city === ev.place ? ev.country : ev.city + ', ' + ev.country) + '</div>' +
+      '<div class="card-place">' + esc(ev.place === ev.city ? ev.city + ', ' + ev.country : ev.city + ', ' + ev.country) + '</div>' +
       '<p class="card-why">' + esc(ev.why) + '</p>' +
+      '<div class="card-book">' + bookingSummary(ev) + '</div>' +
       '<div class="card-foot">' + (ev.who === 'locals' ? '<span class="tag tag-solid">Mostly locals</span>' : '<span class="tag">Locals &amp; visitors</span>') +
-      '<span class="tag">' + esc(statusLabel(st)) + '</span>' + (ev.cost === 'free' ? '<span class="tag">Free</span>' : '') + '</div>' +
+      '<span class="tag">' + esc(statusLabel(st)) + '</span></div>' +
       '</div></a>';
   }
 
@@ -176,5 +194,5 @@
 
   window.LA = { MONTHS: MONTHS, MON: MON, today: today, parse: parse, iso: iso, addDays: addDays, fmtRange: fmtRange, fmtDay: fmtDay,
     spans: spans, status: status, dateLine: dateLine, statusLabel: statusLabel, overlaps: overlaps, load: load, esc: esc, coords: coords,
-    topo: topo, longest: longest, poster: poster, card: card, stateTag: stateTag, reveal: reveal };
+    topo: topo, longest: longest, poster: poster, imgOf: imgOf, credit: credit, bookingSummary: bookingSummary, card: card, stateTag: stateTag, reveal: reveal };
 })();

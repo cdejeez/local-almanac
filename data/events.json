@@ -1,941 +1,1949 @@
 {
-  "updated": "2026-12-16",
-  "types": {
-    "folk": "Folk & custom",
-    "food": "Food & drink",
-    "music": "Music & dance",
-    "markets": "Markets",
-    "faith": "Faith & ritual",
-    "nature": "Seasons & nature"
-  },
-  "seasons": {
-    "advent": "Advent & Christmas markets",
-    "balls": "Vienna ball season",
-    "alpine-autumn": "Alpine cattle drives"
-  },
-  "events": [
+ "updated": "2026-12-16",
+ "types": {
+  "folk": "Folk & custom",
+  "food": "Food & drink",
+  "music": "Music & dance",
+  "markets": "Markets",
+  "faith": "Faith & ritual",
+  "nature": "Seasons & nature"
+ },
+ "seasons": {
+  "advent": "Advent & Christmas markets",
+  "balls": "Vienna ball season",
+  "alpine-autumn": "Alpine cattle drives",
+  "panigiria": "Greek name days & panigiria"
+ },
+ "events": [
+  {
+   "id": "philharmonic-ball",
+   "name": "Vienna Philharmonic Ball",
+   "localName": "Ball der Wiener Philharmoniker",
+   "place": "Musikverein",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2005,
+   "lng": 16.3725,
+   "type": "music",
+   "season": "balls",
+   "who": "both",
+   "window": "A Thursday in late January",
+   "months": [
+    1
+   ],
+   "occurrences": [
     {
-      "id": "philharmonic-ball",
-      "name": "Vienna Philharmonic Ball",
-      "localName": "Ball der Wiener Philharmoniker",
-      "place": "Musikverein",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2005, "lng": 16.3725,
-      "type": "music",
-      "season": "balls",
-      "who": "both",
-      "window": "A Thursday in late January",
-      "months": [1],
-      "occurrences": [{ "start": "2027-01-21", "end": "2027-01-21", "status": "confirmed" }],
-      "cost": "ticketed",
-      "family": false,
-      "bookAhead": 4,
-      "why": "Waltz in the Golden Hall where the New Year's Concert is played, with the orchestra itself opening the night.",
-      "localTip": "Viennese treat it as the season's most musical ball. Tickets go fast, so register for them in autumn.",
-      "source": "https://www.wienerphilharmoniker.at/en/vienna-philharmonic-ball/2027",
-      "combine": ["kaffeesiederball", "ball-of-sciences"]
-    },
-    {
-      "id": "kaffeesiederball",
-      "name": "Kaffeesiederball",
-      "localName": "The coffee house owners' ball",
-      "place": "Hofburg",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2065, "lng": 16.3655,
-      "type": "music",
-      "season": "balls",
-      "who": "locals",
-      "window": "A Friday in late January",
-      "months": [1],
-      "occurrences": [{ "start": "2027-01-22", "end": "2027-01-22", "status": "expected" }],
-      "cost": "ticketed",
-      "family": false,
-      "bookAhead": 3,
-      "why": "Vienna's coffee house owners fill the imperial palace for a night of waltzes, with coffee-house sweets served until the small hours.",
-      "combine": ["philharmonic-ball", "ball-of-sciences"]
-    },
-    {
-      "id": "ball-of-sciences",
-      "name": "Vienna Ball of Sciences",
-      "localName": "Wiener Ball der Wissenschaften",
-      "place": "City Hall",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2108, "lng": 16.3573,
-      "type": "music",
-      "season": "balls",
-      "who": "locals",
-      "window": "A Saturday in late January",
-      "months": [1],
-      "occurrences": [{ "start": "2027-01-23", "end": "2027-01-23", "status": "expected" }],
-      "cost": "ticketed",
-      "family": false,
-      "bookAhead": 3,
-      "why": "A newer ball in the neo-Gothic City Hall, bringing together the city's universities and researchers. A little more relaxed than the classic balls.",
-      "combine": ["kaffeesiederball", "philharmonic-ball"]
-    },
-    {
-      "id": "opera-ball",
-      "name": "Vienna Opera Ball",
-      "localName": "Wiener Opernball",
-      "place": "State Opera",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2030, "lng": 16.3690,
-      "type": "music",
-      "season": "balls",
-      "who": "both",
-      "window": "The Thursday before Ash Wednesday",
-      "months": [2],
-      "occurrences": [{ "start": "2027-02-04", "end": "2027-02-04", "status": "expected" }],
-      "cost": "ticketed",
-      "family": false,
-      "bookAhead": 6,
-      "why": "The opera stage becomes one huge ballroom, opened by debutante couples in white. White tie and floor-length gowns.",
-      "localTip": "Most Viennese watch it on television and go to their own ball instead: the coffee house owners', the scientists', the Philharmonic's.",
-      "combine": ["kaffeesiederball"]
-    },
-    {
-      "id": "tanz-der-marktweiber",
-      "name": "Tanz der Marktweiber",
-      "localName": "The market women's dance",
-      "place": "Viktualienmarkt",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1351, "lng": 11.5762,
-      "type": "folk",
-      "who": "locals",
-      "window": "Shrove Tuesday, late morning",
-      "months": [2, 3],
-      "occurrences": [{ "start": "2027-02-09", "end": "2027-02-09", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "The women who run the market stalls close the carnival season with a costumed dance among the stalls.",
-      "combine": ["starkbierzeit"]
-    },
-    {
-      "id": "starkbierzeit",
-      "name": "Starkbierzeit",
-      "localName": "Strong beer season",
-      "place": "Nockherberg and the brewery halls",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1206, "lng": 11.5795,
-      "type": "food",
-      "who": "locals",
-      "window": "During Lent, roughly late February to March",
-      "months": [2, 3],
-      "typical": { "from": "02-20", "to": "03-31" },
-      "occurrences": [],
-      "cost": "mixed",
-      "family": false,
-      "bookAhead": 1,
-      "why": "Munich's \"fifth season\": strong Lenten beers poured in the old brewery halls, opened with a televised roast of politicians at the Nockherberg.",
-      "combine": ["tanz-der-marktweiber"]
-    },
-    {
-      "id": "hanami",
-      "name": "Hanami",
-      "localName": "Cherry blossom viewing",
-      "place": "Parks across Tokyo and Kyoto, later further north",
-      "city": "Tokyo",
-      "region": "Kantō",
-      "country": "Japan",
-      "lat": 35.7156, "lng": 139.7745,
-      "type": "nature",
-      "who": "both",
-      "window": "Late March to early April in Tokyo and Kyoto; into May in the north",
-      "months": [3, 4],
-      "typical": { "from": "03-22", "to": "04-12" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 6,
-      "why": "Offices, families and friends picnic under the blossoms, following a national forecast that shifts every year.",
-      "localTip": "Do it the way offices do: a tarp, a picnic, and someone sent early to hold the spot. Evening viewing under lanterns is quieter than the weekend afternoons."
-    },
-    {
-      "id": "fruehlingsfest",
-      "name": "Frühlingsfest",
-      "localName": "Spring festival",
-      "place": "Theresienwiese",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1316, "lng": 11.5495,
-      "type": "folk",
-      "who": "locals",
-      "window": "Mid-April into early May, about two weeks",
-      "months": [4, 5],
-      "typical": { "from": "04-17", "to": "05-03" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 1,
-      "why": "Oktoberfest's smaller spring sibling on the same grounds: beer tents and rides, but mostly Munich crowds.",
-      "source": "https://www.munich.travel/pois/maerkte-feste/fruehlingsfest-muenchen",
-      "combine": ["maidult"]
-    },
-    {
-      "id": "maidult",
-      "name": "Maidult",
-      "localName": "Auer Dult in May",
-      "place": "Mariahilfplatz, in the Au",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1275, "lng": 11.5786,
-      "type": "markets",
-      "who": "locals",
-      "window": "Late April to early May",
-      "months": [4, 5],
-      "typical": { "from": "04-25", "to": "05-03" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "A centuries-old fair of pottery, antiques and kitchenware with old wooden carousels. It comes back in July and October.",
-      "source": "https://www.muenchen.de/en/shopping/markets/munich-tradition-auer-dult",
-      "combine": ["fruehlingsfest", "maibaum"]
-    },
-    {
-      "id": "maibaum",
-      "name": "Maibaumaufstellen",
-      "localName": "Maypole raising",
-      "place": "Villages across Upper Bavaria",
-      "city": "Upper Bavaria",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 47.86, "lng": 11.45,
-      "type": "folk",
-      "who": "locals",
-      "window": "1 May; many villages raise a new maypole only every few years",
-      "months": [5],
-      "occurrences": [{ "start": "2027-05-01", "end": "2027-05-01", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "A village raises its painted maypole by hand, with poles and ropes, and then the brass band starts.",
-      "localTip": "Ask the local parish or Rathaus which villages are raising a new pole this year. Not every village does it every year.",
-      "combine": ["maidult"]
-    },
-    {
-      "id": "pahiyas",
-      "name": "Pahiyas Festival",
-      "localName": "Feast of San Isidro Labrador",
-      "place": "Lucban",
-      "city": "Lucban",
-      "region": "Quezon",
-      "country": "Philippines",
-      "lat": 14.1131, "lng": 121.5564,
-      "type": "folk",
-      "who": "both",
-      "window": "15 May every year",
-      "months": [5],
-      "occurrences": [{ "start": "2027-05-15", "end": "2027-05-15", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Houses are dressed in kiping, leaf-shaped rice wafers in every colour, with fruit and vegetables, to thank San Isidro for the harvest.",
-      "localTip": "Stay in town the night before. Traffic from Manila on the day is heavy, and the streets are best early, before the crowds."
-    },
-    {
-      "id": "corpus-christi-lake",
-      "name": "Corpus Christi on the lake",
-      "localName": "Fronleichnam Seeprozession",
-      "place": "Staffelsee and Chiemsee",
-      "city": "Seehausen am Staffelsee",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 47.6930, "lng": 11.1720,
-      "type": "faith",
-      "who": "locals",
-      "window": "Corpus Christi, late May or June",
-      "months": [5, 6],
-      "occurrences": [{ "start": "2027-05-27", "end": "2027-05-27", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 1,
-      "why": "The procession crosses the water in flower-decked boats, with villagers in traditional dress.",
-      "combine": ["maibaum"]
-    },
-    {
-      "id": "landshuter-hochzeit",
-      "name": "Landshuter Hochzeit 1475",
-      "localName": "The Landshut Wedding",
-      "place": "The old town",
-      "city": "Landshut",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.5372, "lng": 12.1522,
-      "type": "folk",
-      "who": "both",
-      "window": "Every four years, over four weekends from late June to mid-July",
-      "months": [6, 7],
-      "occurrences": [{ "start": "2027-06-25", "end": "2027-07-18", "status": "expected" }],
-      "cost": "mixed",
-      "family": true,
-      "bookAhead": 6,
-      "why": "A whole town restages a royal wedding of 1475, in period costume, over four weekends. It only happens every four years, and 2027 is one of them.",
-      "localTip": "Landshuters wear costume in the evenings around town too. The weekday evenings in the old town are when it feels most theirs.",
-      "source": "https://landshuter-hochzeit.de"
-    },
-    {
-      "id": "tollwood-summer",
-      "name": "Tollwood Summer Festival",
-      "localName": "Tollwood Sommerfestival",
-      "place": "Olympiapark",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1698, "lng": 11.5510,
-      "type": "music",
-      "who": "locals",
-      "window": "Mid-June to mid-July",
-      "months": [6, 7],
-      "typical": { "from": "06-15", "to": "07-15" },
-      "occurrences": [],
-      "cost": "mixed",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Open-air concerts, food stalls from around the world and art installations in the Olympiapark, with most of the grounds free to enter.",
-      "combine": ["kocherlball"]
-    },
-    {
-      "id": "san-fermin",
-      "name": "San Fermín",
-      "localName": "Sanfermines",
-      "place": "The old town",
-      "city": "Pamplona",
-      "region": "Navarre",
-      "country": "Spain",
-      "lat": 42.8170, "lng": -1.6440,
-      "type": "folk",
-      "who": "both",
-      "window": "6 to 14 July every year",
-      "months": [7],
-      "occurrences": [{ "start": "2027-07-06", "end": "2027-07-14", "status": "expected" }],
-      "cost": "free",
-      "family": false,
-      "bookAhead": 6,
-      "why": "A week-long fiesta in white and red. The bull runs are the famous part; the music, the peñas and the street life are what Pamplona lives for.",
-      "localTip": "Go to the procession of San Fermín on the morning of 7 July, and spend the afternoons where the peñas march with their bands."
-    },
-    {
-      "id": "kocherlball",
-      "name": "Kocherlball",
-      "localName": "The cooks' ball",
-      "place": "Chinese Tower, English Garden",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1527, "lng": 11.5921,
-      "type": "music",
-      "who": "locals",
-      "window": "Third Sunday of July, from 6am",
-      "months": [7],
-      "occurrences": [{ "start": "2027-07-18", "end": "2027-07-18", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "Thousands dance in traditional dress in the English Garden before breakfast, as Munich's cooks and household staff once did before work.",
-      "combine": ["tollwood-summer"]
-    },
-    {
-      "id": "panigiri-15-august",
-      "name": "Dekapentavgoustos panigiri",
-      "localName": "Feast of the Dormition, 15 August",
-      "place": "Island and mountain villages across Greece",
-      "city": "Ikaria",
-      "region": "North Aegean",
-      "country": "Greece",
-      "lat": 37.6050, "lng": 26.1600,
-      "type": "faith",
-      "who": "locals",
-      "window": "15 August, starting the evening before",
-      "months": [8],
-      "occurrences": [{ "start": "2027-08-15", "end": "2027-08-15", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 4,
-      "why": "After the service for the Virgin Mary, the village sets long tables in the square: food, wine, live music and dancing until dawn. Ikaria is famous for them, but every village has its own.",
-      "localTip": "Ask at the kafeneio which villages are celebrating. Arrive hungry, bring cash, and join the circle when the syrtos starts."
-    },
-    {
-      "id": "gaeubodenvolksfest",
-      "name": "Gäubodenvolksfest",
-      "localName": "Gäuboden folk festival",
-      "place": "Am Hagen fairground",
-      "city": "Straubing",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.8840, "lng": 12.5655,
-      "type": "food",
-      "who": "locals",
-      "window": "Mid-August, about eleven days",
-      "months": [8],
-      "typical": { "from": "08-08", "to": "08-20" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Bavaria's second-largest folk festival, with beer tents and rides, and a crowd that is almost entirely from the region."
-    },
-    {
-      "id": "viehscheid-bad-hindelang",
-      "name": "Viehscheid in Bad Hindelang",
-      "localName": "The cattle sorting",
-      "place": "Scheidplatz",
-      "city": "Bad Hindelang",
-      "region": "Allgäu, Bavaria",
-      "country": "Germany",
-      "lat": 47.5047, "lng": 10.3714,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "11 September, or the Saturday before if the 11th is a Sunday",
-      "months": [9],
-      "occurrences": [{ "start": "2027-09-11", "end": "2027-09-11", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "The herds come home from the summer pastures and are sorted back to their farmers at the Scheidplatz, then the beer tent fills.",
-      "source": "https://www.festivalsindeutschland.de/festival/viehscheid-bad-hindelang",
-      "combine": ["almabtrieb-koenigssee", "almabtrieb-auffach"]
-    },
-    {
-      "id": "almabtrieb-auffach",
-      "name": "Almabtrieb in Auffach",
-      "localName": "The cattle drive",
-      "place": "Auffach, Wildschönau valley",
-      "city": "Auffach",
-      "region": "Tyrol",
-      "country": "Austria",
-      "lat": 47.4330, "lng": 12.0330,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "A Saturday in mid to late September (19 September in 2026)",
-      "months": [9],
-      "typical": { "from": "09-12", "to": "09-30" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "featured": true,
-      "why": "After a summer on the high pastures, the herds walk back down to the valley, the lead cows wearing tall crowns of flowers and ribbons and the biggest bells. The village comes out to meet them, and the afternoon becomes a festival.",
-      "tradition": "The crowns are a thank-you. By custom the herd is only decorated if the summer on the alp passed without an accident to animals or herders. In a year of loss, the cattle come down plain. Seeing the flowers means everyone came home.",
-      "day": [
-        ["Morning", "The herders and cattle set off from the alpine huts. Arrive early to find a spot along the route."],
-        ["Midday", "The decorated herds reach the village, bells first. Give them room: the cows have right of way."],
-        ["Afternoon", "Brass music, local cheese and Krapfen, and the whole valley at long tables."]
-      ],
-      "tips": [
-        "Weather can move the date. Check the village's page the morning of.",
-        "Sturdy shoes: village lanes, meadows and what cows leave behind.",
-        "Dirndl and Lederhosen are welcome, never expected.",
-        "Bring cash for food and the farmers' stalls.",
-        "Getting there: train to Wörgl, then the valley bus. Under two hours from Munich."
-      ],
-      "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
-      "combine": ["almabtrieb-reith", "almabtrieb-fuegen", "almabtrieb-soell", "almabtrieb-koenigssee"]
-    },
-    {
-      "id": "almabtrieb-reith",
-      "name": "Almabtrieb in Reith im Alpbachtal",
-      "localName": "The cattle drive",
-      "place": "Reith im Alpbachtal",
-      "city": "Reith im Alpbachtal",
-      "region": "Tyrol",
-      "country": "Austria",
-      "lat": 47.4667, "lng": 11.8833,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "Two Saturdays in the second half of September",
-      "months": [9],
-      "typical": { "from": "09-12", "to": "09-30" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Decorated herds come down through one of Tyrol's prettiest villages, with a farmers' market and music in the square.",
-      "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
-      "combine": ["almabtrieb-auffach", "almabtrieb-fuegen"]
-    },
-    {
-      "id": "almabtrieb-fuegen",
-      "name": "Almabtrieb in Fügen",
-      "localName": "The cattle drive",
-      "place": "Fügen, Zillertal",
-      "city": "Fügen",
-      "region": "Tyrol",
-      "country": "Austria",
-      "lat": 47.3500, "lng": 11.8500,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "Several Saturdays from mid-September to early October",
-      "months": [9, 10],
-      "typical": { "from": "09-10", "to": "10-05" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "With several drive days each season, Fügen is the easiest place to plan a trip around an Almabtrieb.",
-      "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
-      "combine": ["almabtrieb-reith", "almabtrieb-auffach"]
-    },
-    {
-      "id": "almabtrieb-soell",
-      "name": "Almabtrieb in Söll",
-      "localName": "The cattle drive",
-      "place": "Söll, Wilder Kaiser",
-      "city": "Söll",
-      "region": "Tyrol",
-      "country": "Austria",
-      "lat": 47.5039, "lng": 12.1925,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "A Saturday in mid to late September",
-      "months": [9],
-      "typical": { "from": "09-12", "to": "09-30" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "The herds come down beneath the Wilder Kaiser peaks, followed by a village festival.",
-      "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
-      "combine": ["almabtrieb-auffach"]
-    },
-    {
-      "id": "almabtrieb-koenigssee",
-      "name": "Almabtrieb across the Königssee",
-      "localName": "The cattle drive by boat",
-      "place": "Schönau am Königssee",
-      "city": "Schönau am Königssee",
-      "region": "Berchtesgadener Land, Bavaria",
-      "country": "Germany",
-      "lat": 47.5936, "lng": 12.9844,
-      "type": "folk",
-      "season": "alpine-autumn",
-      "who": "locals",
-      "window": "Early autumn, set by the weather on the alp",
-      "months": [9, 10],
-      "typical": { "from": "09-15", "to": "10-15" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "The pastures can't be reached over land, so the cattle cross the lake by boat to the Seelände landing, then are decorated for the walk home.",
-      "source": "https://www.berchtesgaden.de/region/brauchtum-kultur/almsommer/almabtrieb-koenigssee",
-      "combine": ["viehscheid-bad-hindelang", "almabtrieb-auffach"]
-    },
-    {
-      "id": "oktoberfest",
-      "name": "Oktoberfest",
-      "localName": "Wiesn",
-      "place": "Theresienwiese",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1316, "lng": 11.5495,
-      "type": "food",
-      "who": "both",
-      "window": "Mid-September to the first Sunday in October",
-      "months": [9, 10],
-      "occurrences": [{ "start": "2027-09-18", "end": "2027-10-03", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 6,
-      "why": "The original: brewery tents, brass bands, rides and Bavarian food on the Theresienwiese.",
-      "localTip": "Munich families go at weekday lunchtime, to the smaller tents, with a table booked months ahead. Evenings and weekends belong to the crowds.",
-      "source": "https://www.muenchen.de/fr/evenements/oktoberfest/loktoberfest-2024-munich",
-      "combine": ["wiener-wiesn", "almabtrieb-auffach"]
-    },
-    {
-      "id": "wiener-wiesn",
-      "name": "Wiener Wiesn-Fest",
-      "localName": "Vienna's Wiesn",
-      "place": "Kaiserwiese, Prater",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2165, "lng": 16.3960,
-      "type": "music",
-      "who": "locals",
-      "window": "Late September to mid-October, about three weeks",
-      "months": [9, 10],
-      "typical": { "from": "09-24", "to": "10-12" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Vienna's own folk festival: Austrian bands, dirndls and a fraction of Munich's crowds.",
-      "combine": ["oktoberfest"]
-    },
-    {
-      "id": "kirchweihdult",
-      "name": "Kirchweihdult",
-      "localName": "Auer Dult in October",
-      "place": "Mariahilfplatz, in the Au",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1275, "lng": 11.5786,
-      "type": "markets",
-      "who": "locals",
-      "window": "Mid-October",
-      "months": [10],
-      "typical": { "from": "10-14", "to": "10-25" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "The autumn round of the Auer Dult, timed with the old church-fair holiday: pottery, antiques and a wooden carousel.",
-      "source": "https://www.muenchen.de/en/shopping/markets/munich-tradition-auer-dult",
-      "combine": ["maidult"]
-    },
-    {
-      "id": "leonhardifahrt",
-      "name": "Leonhardifahrt",
-      "localName": "Tölzer Leonhardifahrt",
-      "place": "Up to the Kalvarienberg",
-      "city": "Bad Tölz",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 47.7604, "lng": 11.5577,
-      "type": "faith",
-      "who": "locals",
-      "window": "6 November, the feast of St Leonhard",
-      "months": [11],
-      "occurrences": [{ "start": "2027-11-06", "end": "2027-11-06", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "Decorated horse-drawn wagons, carrying people in traditional dress, climb to the Kalvarienberg chapel to have the horses blessed.",
-      "source": "https://www.festivalsindeutschland.de/festival/toelzer-leonhardifahrt"
-    },
-    {
-      "id": "christkindlmarkt-marienplatz",
-      "name": "Christkindlmarkt at Marienplatz",
-      "localName": "Munich Christkindlmarkt",
-      "place": "Marienplatz",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1374, "lng": 11.5755,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 24 December",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2026-11-20", "end": "2026-12-24", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 3,
-      "why": "One of Germany's oldest Christmas markets, beneath the neo-Gothic town hall.",
-      "localTip": "Munich locals pass through on the way somewhere else. For lingering, they go to Tollwood or the medieval market on Wittelsbacherplatz.",
-      "source": "https://www.muenchen.de/christkindlmarkt",
-      "combine": ["tollwood-winter", "munich-medieval-market"]
-    },
-    {
-      "id": "tollwood-winter",
-      "name": "Tollwood Winter Festival",
-      "localName": "Tollwood Winterfestival",
-      "place": "Theresienwiese",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1300, "lng": 11.5480,
-      "type": "markets",
-      "season": "advent",
-      "who": "locals",
-      "window": "Late November to 31 December",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2026-11-24", "end": "2026-12-31", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 1,
-      "why": "The alternative Christmas market: handmade crafts, organic food from around the world, circus shows and a big New Year's Eve party. Entry to the grounds is free.",
-      "source": "https://www.muenchen.de/veranstaltungen/tollwood-winterfestival-2026",
-      "combine": ["christkindlmarkt-marienplatz"]
-    },
-    {
-      "id": "munich-medieval-market",
-      "name": "Medieval Christmas Market",
-      "localName": "Mittelaltermarkt",
-      "place": "Wittelsbacherplatz",
-      "city": "Munich",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 48.1430, "lng": 11.5770,
-      "type": "markets",
-      "season": "advent",
-      "who": "locals",
-      "window": "Late November to 23 December",
-      "months": [11, 12],
-      "typical": { "from": "11-23", "to": "12-23" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "Traders in period costume, fire-roasted food and mead, a few streets from Marienplatz.",
-      "combine": ["christkindlmarkt-marienplatz"]
-    },
-    {
-      "id": "fraueninsel-market",
-      "name": "Christkindlmarkt on the Fraueninsel",
-      "localName": "Inselweihnacht",
-      "place": "Fraueninsel, Chiemsee",
-      "city": "Fraueninsel",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 47.8748, "lng": 12.4238,
-      "type": "markets",
-      "season": "advent",
-      "who": "locals",
-      "window": "First two weekends of Advent, Thursday to Sunday",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2027-11-25", "end": "2027-12-05", "status": "expected" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 1,
-      "why": "Reached only by boat, with stalls around the island's Benedictine abbey and along the shore.",
-      "source": "https://www.adac.de/der-adac/regionalclubs/suedbayern/reise-freizeit/besondere-christkindlmaerkte-bayern-inselweihnacht-chiemsee/",
-      "combine": ["salzburg-christkindlmarkt"]
-    },
-    {
-      "id": "spittelberg-market",
-      "name": "Spittelberg Christmas market",
-      "localName": "Weihnachtsmarkt am Spittelberg",
-      "place": "Spittelberg, 7th district",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2032, "lng": 16.3550,
-      "type": "markets",
-      "season": "advent",
-      "who": "locals",
-      "window": "Mid-November to 23 December",
-      "months": [11, 12],
-      "typical": { "from": "11-14", "to": "12-23" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 0,
-      "why": "Handmade crafts in the Biedermeier lanes of an old artists' quarter, and where the Viennese meet for punch after work.",
-      "source": "https://www.wien.gv.at/veranstaltungen/weihnachtsmarkt-spittelberg",
-      "combine": ["wiener-christkindlmarkt", "schoenbrunn-market"]
-    },
-    {
-      "id": "wiener-christkindlmarkt",
-      "name": "Wiener Christkindlmarkt",
-      "localName": "Vienna Christmas market",
-      "place": "Rathausplatz",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.2108, "lng": 16.3573,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Mid-November to 26 December",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2026-11-13", "end": "2026-12-26", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 3,
-      "why": "The grand one, beneath the neo-Gothic City Hall, with the park beside it lit up.",
-      "localTip": "See it lit once. Then do as the Viennese do and meet for punch after work in the lanes of Spittelberg.",
-      "source": "https://www.wien.info/de/aktuell/veranstaltungen/wiener-christkindlmarkt-1001446",
-      "combine": ["spittelberg-market", "schoenbrunn-market"]
-    },
-    {
-      "id": "schoenbrunn-market",
-      "name": "Christmas market at Schönbrunn",
-      "localName": "Weihnachtsmarkt Schloss Schönbrunn",
-      "place": "Schönbrunn Palace forecourt",
-      "city": "Vienna",
-      "region": "Vienna",
-      "country": "Austria",
-      "lat": 48.1847, "lng": 16.3122,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 26 December, then a New Year market",
-      "months": [11, 12, 1],
-      "typical": { "from": "11-21", "to": "12-26" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Austrian crafts and daily concerts in front of the imperial summer palace.",
-      "combine": ["spittelberg-market"]
-    },
-    {
-      "id": "salzburg-christkindlmarkt",
-      "name": "Salzburger Christkindlmarkt",
-      "localName": "Salzburg Christmas market",
-      "place": "Domplatz and Residenzplatz",
-      "city": "Salzburg",
-      "region": "Salzburg",
-      "country": "Austria",
-      "lat": 47.7980, "lng": 13.0467,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 1 January",
-      "months": [11, 12, 1],
-      "occurrences": [{ "start": "2026-11-19", "end": "2027-01-01", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 3,
-      "why": "Stalls fill the two squares beside the cathedral, with the fortress lit up on the hill above.",
-      "localTip": "Come on a weekday evening, then take the bus out to Hellbrunn, where the palace windows become an Advent calendar.",
-      "source": "https://www.salzburg.info/de/veranstaltungen/veranstaltungskalender/salzburger-christkindlmarkt-am-dom-und-residenzplatz_event_42164337",
-      "combine": ["hellbrunn-adventzauber", "wolfgangsee-advent"]
-    },
-    {
-      "id": "hellbrunn-adventzauber",
-      "name": "Hellbrunner Adventzauber",
-      "localName": "Advent at Hellbrunn",
-      "place": "Hellbrunn Palace",
-      "city": "Salzburg",
-      "region": "Salzburg",
-      "country": "Austria",
-      "lat": 47.7629, "lng": 13.0606,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 24 December",
-      "months": [11, 12],
-      "typical": { "from": "11-20", "to": "12-24" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "In the courtyard and park of a 17th-century palace, whose windows become a giant Advent calendar.",
-      "combine": ["salzburg-christkindlmarkt"]
-    },
-    {
-      "id": "wolfgangsee-advent",
-      "name": "Wolfgangsee Advent",
-      "localName": "Wolfgangseer Advent",
-      "place": "St. Wolfgang, St. Gilgen and Strobl",
-      "city": "St. Wolfgang",
-      "region": "Salzkammergut",
-      "country": "Austria",
-      "lat": 47.7390, "lng": 13.4480,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to late December",
-      "months": [11, 12],
-      "typical": { "from": "11-20", "to": "12-23" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Three lakeside villages share one Advent, linked by boat, with a giant lantern floating on the lake.",
-      "combine": ["salzburg-christkindlmarkt"]
-    },
-    {
-      "id": "innsbruck-market",
-      "name": "Innsbruck Old Town Christmas market",
-      "localName": "Christkindlmarkt Altstadt",
-      "place": "Old Town, by the Golden Roof",
-      "city": "Innsbruck",
-      "region": "Tyrol",
-      "country": "Austria",
-      "lat": 47.2686, "lng": 11.3933,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Mid-November to 6 January",
-      "months": [11, 12, 1],
-      "typical": { "from": "11-15", "to": "01-06" },
-      "occurrences": [],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 2,
-      "why": "Beneath the Golden Roof in the medieval old town, with the Nordkette mountains behind."
-    },
-    {
-      "id": "nuremberg-christkindlesmarkt",
-      "name": "Nürnberger Christkindlesmarkt",
-      "localName": "Nuremberg Christmas market",
-      "place": "Hauptmarkt",
-      "city": "Nuremberg",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 49.4540, "lng": 11.0775,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 24 December",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2026-11-27", "end": "2026-12-24", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 4,
-      "why": "Opened each year by the Christkind from the church balcony, with Nuremberg gingerbread and finger-sized Rostbratwurst.",
-      "localTip": "Nurembergers go early on weekdays, or skip the Hauptmarkt for the smaller children's market on Hans-Sachs-Platz.",
-      "source": "https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html",
-      "combine": ["regensburg-thurn-taxis"]
-    },
-    {
-      "id": "regensburg-thurn-taxis",
-      "name": "Romantic Christmas market at Thurn und Taxis",
-      "localName": "Romantischer Weihnachtsmarkt",
-      "place": "St. Emmeram Palace",
-      "city": "Regensburg",
-      "region": "Bavaria",
-      "country": "Germany",
-      "lat": 49.0153, "lng": 12.0928,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 23 December",
-      "months": [11, 12],
-      "typical": { "from": "11-25", "to": "12-23" },
-      "occurrences": [],
-      "cost": "ticketed",
-      "family": true,
-      "bookAhead": 2,
-      "why": "In the courtyards of a princely palace, with craftspeople working at their stalls and fire pits to keep warm.",
-      "combine": ["nuremberg-christkindlesmarkt"]
-    },
-    {
-      "id": "dresden-striezelmarkt",
-      "name": "Dresdner Striezelmarkt",
-      "localName": "Striezelmarkt",
-      "place": "Altmarkt",
-      "city": "Dresden",
-      "region": "Saxony",
-      "country": "Germany",
-      "lat": 51.0493, "lng": 13.7381,
-      "type": "markets",
-      "season": "advent",
-      "who": "both",
-      "window": "Late November to 24 December",
-      "months": [11, 12],
-      "occurrences": [{ "start": "2026-11-25", "end": "2026-12-24", "status": "confirmed" }],
-      "cost": "free",
-      "family": true,
-      "bookAhead": 4,
-      "why": "Germany's oldest recorded Christmas market, dating to 1434, named after the Stollen (Striezel) still sold there.",
-      "source": "https://www.dresden.de/media/pdf/wirtschaft/markte/STM-2026-Ausschreibungstext.pdf"
+     "start": "2027-01-21",
+     "end": "2027-01-21",
+     "status": "confirmed"
     }
-  ]
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 4,
+   "why": "Waltz in the Golden Hall where the New Year's Concert is played, with the orchestra itself opening the night.",
+   "localTip": "Viennese treat it as the season's most musical ball. Tickets go fast, so register for them in autumn.",
+   "source": "https://www.wienerphilharmoniker.at/en/vienna-philharmonic-ball/2027",
+   "combine": [
+    "kaffeesiederball",
+    "ball-of-sciences"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1566902249079-c97d67671278?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Maksym Kaharlytskyi",
+    "creditUrl": "https://unsplash.com/photos/man-and-woman-dancing-inside-building-H0rpqkUlmWk",
+    "caption": "Dancing"
+   },
+   "booking": {
+    "tickets": "Needed",
+    "price": "€220 (€75 students under 27); late-night entry from 00:30 €120",
+    "how": "At the Philharmonic ticket office on Kärntner Ring 12, or online. No email reservations. Dress: floor-length gown or tails.",
+    "opens": "11 January 2027 (tables from 5 October 2026)",
+    "link": "https://www.wienerphilharmoniker.at/en/vienna-philharmonic-ball/2027"
+   },
+   "pairs": [
+    {
+     "id": "kaffeesiederball",
+     "note": "The next night."
+    },
+    {
+     "id": "ball-of-sciences",
+     "note": "The night after that: three balls in one weekend."
+    }
+   ]
+  },
+  {
+   "id": "kaffeesiederball",
+   "name": "Kaffeesiederball",
+   "localName": "The coffee house owners' ball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "window": "A Friday in late January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-22",
+     "end": "2027-01-22",
+     "status": "expected"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Vienna's coffee house owners fill the imperial palace for a night of waltzes, with coffee-house sweets served until the small hours.",
+   "combine": [
+    "philharmonic-ball",
+    "ball-of-sciences"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1575448913281-98e9e5d3f193?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Preillumination SeTh",
+    "creditUrl": "https://unsplash.com/photos/man-wearing-balck-suit-jacket-and-woman-wearing-red-dress-dancing-cNlQpTstCK8",
+    "caption": "Dancing"
+   },
+   "booking": {
+    "tickets": "Needed",
+    "price": "€210",
+    "how": "Online at kaffeesiederball.at, released in contingents through the autumn.",
+    "opens": "Autumn before the ball",
+    "link": "https://www.kaffeesiederball.at/en/"
+   },
+   "pairs": [
+    {
+     "id": "philharmonic-ball",
+     "note": "The night before."
+    },
+    {
+     "id": "ball-of-sciences",
+     "note": "The night after."
+    }
+   ]
+  },
+  {
+   "id": "ball-of-sciences",
+   "name": "Vienna Ball of Sciences",
+   "localName": "Wiener Ball der Wissenschaften",
+   "place": "City Hall",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2108,
+   "lng": 16.3573,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "window": "A Saturday in late January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-23",
+     "end": "2027-01-23",
+     "status": "expected"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "A newer ball in the neo-Gothic City Hall, bringing together the city's universities and researchers. A little more relaxed than the classic balls.",
+   "combine": [
+    "kaffeesiederball",
+    "philharmonic-ball"
+   ],
+   "booking": {
+    "tickets": "Needed",
+    "price": "€150 (€60 students under 27); table seats €300 a pair",
+    "how": "Online shop, no reservations. Dress code allows gowns, tails, tuxedos, cocktail dresses or a black suit, with no gender rules.",
+    "opens": "9 November 2026",
+    "link": "https://www.wissenschaftsball.at/en/faq/"
+   }
+  },
+  {
+   "id": "opera-ball",
+   "name": "Vienna Opera Ball",
+   "localName": "Wiener Opernball",
+   "place": "State Opera",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.203,
+   "lng": 16.369,
+   "type": "music",
+   "season": "balls",
+   "who": "both",
+   "window": "The Thursday before Ash Wednesday",
+   "months": [
+    2
+   ],
+   "occurrences": [
+    {
+     "start": "2027-02-04",
+     "end": "2027-02-04",
+     "status": "expected"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 6,
+   "why": "The opera stage becomes one huge ballroom, opened by debutante couples in white. White tie and floor-length gowns.",
+   "localTip": "Most Viennese watch it on television and go to their own ball instead: the coffee house owners', the scientists', the Philharmonic's.",
+   "combine": [
+    "kaffeesiederball"
+   ],
+   "booking": {
+    "tickets": "Needed",
+    "price": "€410 entry in 2026 (no seat); table seats €230 each",
+    "how": "Entry tickets are drawn by lottery in early June, then sold only with a table seat. Boxes by email to the State Opera.",
+    "opens": "Lottery in June for the following February",
+    "link": "https://www.wiener-staatsoper.at/en/opera-ball/tickets"
+   }
+  },
+  {
+   "id": "tanz-der-marktweiber",
+   "name": "Tanz der Marktweiber",
+   "localName": "The market women's dance",
+   "place": "Viktualienmarkt",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1351,
+   "lng": 11.5762,
+   "type": "folk",
+   "who": "locals",
+   "window": "Shrove Tuesday, late morning",
+   "months": [
+    2,
+    3
+   ],
+   "occurrences": [
+    {
+     "start": "2027-02-09",
+     "end": "2027-02-09",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "The women who run the market stalls close the carnival season with a costumed dance among the stalls.",
+   "combine": [
+    "starkbierzeit"
+   ]
+  },
+  {
+   "id": "starkbierzeit",
+   "name": "Starkbierzeit",
+   "localName": "Strong beer season",
+   "place": "Nockherberg and the brewery halls",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1206,
+   "lng": 11.5795,
+   "type": "food",
+   "who": "locals",
+   "window": "During Lent, roughly late February to March",
+   "months": [
+    2,
+    3
+   ],
+   "typical": {
+    "from": "02-20",
+    "to": "03-31"
+   },
+   "occurrences": [],
+   "cost": "mixed",
+   "family": false,
+   "bookAhead": 1,
+   "why": "Munich's \"fifth season\": strong Lenten beers poured in the old brewery halls, opened with a televised roast of politicians at the Nockherberg.",
+   "combine": [
+    "tanz-der-marktweiber"
+   ]
+  },
+  {
+   "id": "hanami",
+   "name": "Hanami",
+   "localName": "Cherry blossom viewing",
+   "place": "Parks across Tokyo and Kyoto, later further north",
+   "city": "Tokyo",
+   "region": "Kantō",
+   "country": "Japan",
+   "lat": 35.7156,
+   "lng": 139.7745,
+   "type": "nature",
+   "who": "both",
+   "window": "Late March to early April in Tokyo and Kyoto; into May in the north",
+   "months": [
+    3,
+    4
+   ],
+   "typical": {
+    "from": "03-22",
+    "to": "04-12"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 6,
+   "why": "Offices, families and friends picnic under the blossoms, following a national forecast that shifts every year.",
+   "localTip": "Do it the way offices do: a tarp, a picnic, and someone sent early to hold the spot. Evening viewing under lanterns is quieter than the weekend afternoons.",
+   "image": {
+    "src": "https://images.unsplash.com/photo-1789152066296-b4ed61c51afc?auto=format&fit=crop&w=1400&q=70",
+    "credit": "sheeyoon Chen",
+    "creditUrl": "https://unsplash.com/photos/people-under-blooming-cherry-trees-Yjf3YMvC1l8",
+    "caption": "Under the cherry trees, Tokyo"
+   }
+  },
+  {
+   "id": "fruehlingsfest",
+   "name": "Frühlingsfest",
+   "localName": "Spring festival",
+   "place": "Theresienwiese",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1316,
+   "lng": 11.5495,
+   "type": "folk",
+   "who": "locals",
+   "window": "Mid-April into early May, about two weeks",
+   "months": [
+    4,
+    5
+   ],
+   "typical": {
+    "from": "04-17",
+    "to": "05-03"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 1,
+   "why": "Oktoberfest's smaller spring sibling on the same grounds: beer tents and rides, but mostly Munich crowds.",
+   "source": "https://www.munich.travel/pois/maerkte-feste/fruehlingsfest-muenchen",
+   "combine": [
+    "maidult"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1790318587973-8c9db21ebc70?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Vivian Arcidiacono",
+    "creditUrl": "https://unsplash.com/photos/people-in-traditional-bavarian-clothing-nOZFFnevINA",
+    "caption": "In Tracht on a Munich pavement"
+   }
+  },
+  {
+   "id": "maidult",
+   "name": "Maidult",
+   "localName": "Auer Dult in May",
+   "place": "Mariahilfplatz, in the Au",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1275,
+   "lng": 11.5786,
+   "type": "markets",
+   "who": "locals",
+   "window": "Late April to early May",
+   "months": [
+    4,
+    5
+   ],
+   "typical": {
+    "from": "04-25",
+    "to": "05-03"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "A centuries-old fair of pottery, antiques and kitchenware with old wooden carousels. It comes back in July and October.",
+   "source": "https://www.muenchen.de/en/shopping/markets/munich-tradition-auer-dult",
+   "combine": [
+    "fruehlingsfest",
+    "maibaum"
+   ]
+  },
+  {
+   "id": "maibaum",
+   "name": "Maibaumaufstellen",
+   "localName": "Maypole raising",
+   "place": "Villages across Upper Bavaria",
+   "city": "Upper Bavaria",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 47.86,
+   "lng": 11.45,
+   "type": "folk",
+   "who": "locals",
+   "window": "1 May; many villages raise a new maypole only every few years",
+   "months": [
+    5
+   ],
+   "occurrences": [
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "A village raises its painted maypole by hand, with poles and ropes, and then the brass band starts.",
+   "localTip": "Ask the local parish or Rathaus which villages are raising a new pole this year. Not every village does it every year.",
+   "combine": [
+    "maidult"
+   ]
+  },
+  {
+   "id": "pahiyas",
+   "name": "Pahiyas Festival",
+   "localName": "Feast of San Isidro Labrador",
+   "place": "Lucban",
+   "city": "Lucban",
+   "region": "Quezon",
+   "country": "Philippines",
+   "lat": 14.1131,
+   "lng": 121.5564,
+   "type": "folk",
+   "who": "both",
+   "window": "15 May every year",
+   "months": [
+    5
+   ],
+   "occurrences": [
+    {
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Houses are dressed in kiping, leaf-shaped rice wafers in every colour, with fruit and vegetables, to thank San Isidro for the harvest.",
+   "localTip": "Stay in town the night before. Traffic from Manila on the day is heavy, and the streets are best early, before the crowds."
+  },
+  {
+   "id": "corpus-christi-lake",
+   "name": "Corpus Christi on the lake",
+   "localName": "Fronleichnam Seeprozession",
+   "place": "Staffelsee and Chiemsee",
+   "city": "Seehausen am Staffelsee",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 47.693,
+   "lng": 11.172,
+   "type": "faith",
+   "who": "locals",
+   "window": "Corpus Christi, late May or June",
+   "months": [
+    5,
+    6
+   ],
+   "occurrences": [
+    {
+     "start": "2027-05-27",
+     "end": "2027-05-27",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 1,
+   "why": "The procession crosses the water in flower-decked boats, with villagers in traditional dress.",
+   "combine": [
+    "maibaum"
+   ]
+  },
+  {
+   "id": "landshuter-hochzeit",
+   "name": "Landshuter Hochzeit 1475",
+   "localName": "The Landshut Wedding",
+   "place": "The old town",
+   "city": "Landshut",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.5372,
+   "lng": 12.1522,
+   "type": "folk",
+   "who": "both",
+   "window": "Every four years, over four weekends from late June to mid-July",
+   "months": [
+    6,
+    7
+   ],
+   "occurrences": [
+    {
+     "start": "2027-06-25",
+     "end": "2027-07-18",
+     "status": "expected"
+    }
+   ],
+   "cost": "mixed",
+   "family": true,
+   "bookAhead": 6,
+   "why": "A whole town restages a royal wedding of 1475, in period costume, over four weekends. It only happens every four years, and 2027 is one of them.",
+   "localTip": "Landshuters wear costume in the evenings around town too. The weekday evenings in the old town are when it feels most theirs.",
+   "source": "https://landshuter-hochzeit.de",
+   "booking": {
+    "tickets": "Some parts",
+    "price": "Old town and most of the programme free; the wedding procession grandstand and selected events ticketed",
+    "how": "Tickets via the official site.",
+    "opens": "Sales announced from summer 2026",
+    "link": "https://landshuter-hochzeit.de"
+   }
+  },
+  {
+   "id": "tollwood-summer",
+   "name": "Tollwood Summer Festival",
+   "localName": "Tollwood Sommerfestival",
+   "place": "Olympiapark",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1698,
+   "lng": 11.551,
+   "type": "music",
+   "who": "locals",
+   "window": "Mid-June to mid-July",
+   "months": [
+    6,
+    7
+   ],
+   "typical": {
+    "from": "06-15",
+    "to": "07-15"
+   },
+   "occurrences": [],
+   "cost": "mixed",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Open-air concerts, food stalls from around the world and art installations in the Olympiapark, with most of the grounds free to enter.",
+   "combine": [
+    "kocherlball"
+   ]
+  },
+  {
+   "id": "san-fermin",
+   "name": "San Fermín",
+   "localName": "Sanfermines",
+   "place": "The old town",
+   "city": "Pamplona",
+   "region": "Navarre",
+   "country": "Spain",
+   "lat": 42.817,
+   "lng": -1.644,
+   "type": "folk",
+   "who": "both",
+   "window": "6 to 14 July every year",
+   "months": [
+    7
+   ],
+   "occurrences": [
+    {
+     "start": "2027-07-06",
+     "end": "2027-07-14",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": false,
+   "bookAhead": 6,
+   "why": "A week-long fiesta in white and red. The bull runs are the famous part; the music, the peñas and the street life are what Pamplona lives for.",
+   "localTip": "Go to the procession of San Fermín on the morning of 7 July, and spend the afternoons where the peñas march with their bands.",
+   "image": {
+    "src": "https://images.unsplash.com/photo-1533551022582-eb54e1ba21a5?auto=format&fit=crop&w=1400&q=70",
+    "credit": "San Fermin Pamplona – Navarra",
+    "creditUrl": "https://unsplash.com/photos/crowd-on-street-YNlDe1XTCgQ",
+    "caption": "The streets of Pamplona during San Fermín"
+   },
+   "booking": {
+    "tickets": "Not needed",
+    "price": "Free in the streets. A balcony spot over the bull run costs roughly $90–350 per person",
+    "how": "Book a balcony online well ahead; rooms in Pamplona go months in advance.",
+    "opens": "",
+    "link": "https://www.pamplona.es/en/turismo/sanfermin/sanferminparacosmopolitas"
+   }
+  },
+  {
+   "id": "kocherlball",
+   "name": "Kocherlball",
+   "localName": "The cooks' ball",
+   "place": "Chinese Tower, English Garden",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1527,
+   "lng": 11.5921,
+   "type": "music",
+   "who": "locals",
+   "window": "Third Sunday of July, from 6am",
+   "months": [
+    7
+   ],
+   "occurrences": [
+    {
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "Thousands dance in traditional dress in the English Garden before breakfast, as Munich's cooks and household staff once did before work.",
+   "combine": [
+    "tollwood-summer"
+   ]
+  },
+  {
+   "id": "panigiri-15-august",
+   "name": "Dekapentavgoustos panigiri",
+   "localName": "Feast of the Dormition, 15 August",
+   "place": "Island and mountain villages across Greece",
+   "city": "Ikaria",
+   "region": "North Aegean",
+   "country": "Greece",
+   "lat": 37.605,
+   "lng": 26.16,
+   "type": "faith",
+   "who": "locals",
+   "window": "15 August, starting the evening before",
+   "months": [
+    8
+   ],
+   "occurrences": [
+    {
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "After the service for the Virgin Mary, the village sets long tables in the square: food, wine, live music and dancing until dawn. Ikaria is famous for them, but every village has its own.",
+   "localTip": "Ask at the kafeneio which villages are celebrating. Arrive hungry, bring cash, and join the circle when the syrtos starts.",
+   "image": {
+    "src": "https://images.unsplash.com/photo-1761774958264-f14d8f88cff5?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Alexandros Giannakakis",
+    "creditUrl": "https://unsplash.com/photos/blurred-motion-of-people-dancing-at-night-r0oCsbcBuC0",
+    "caption": "Dancing at night on Kythira"
+   },
+   "season": "panigiria",
+   "pairs": [
+    {
+     "id": "metamorfosi-ikaria",
+     "note": "Nine days earlier on Ikaria: arrive for 6 August and stay."
+    }
+   ]
+  },
+  {
+   "id": "gaeubodenvolksfest",
+   "name": "Gäubodenvolksfest",
+   "localName": "Gäuboden folk festival",
+   "place": "Am Hagen fairground",
+   "city": "Straubing",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.884,
+   "lng": 12.5655,
+   "type": "food",
+   "who": "locals",
+   "window": "Mid-August, about eleven days",
+   "months": [
+    8
+   ],
+   "typical": {
+    "from": "08-08",
+    "to": "08-20"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Bavaria's second-largest folk festival, with beer tents and rides, and a crowd that is almost entirely from the region."
+  },
+  {
+   "id": "viehscheid-bad-hindelang",
+   "name": "Viehscheid in Bad Hindelang",
+   "localName": "The cattle sorting",
+   "place": "Scheidplatz",
+   "city": "Bad Hindelang",
+   "region": "Allgäu, Bavaria",
+   "country": "Germany",
+   "lat": 47.5047,
+   "lng": 10.3714,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "11 September, or the Saturday before if the 11th is a Sunday",
+   "months": [
+    9
+   ],
+   "occurrences": [
+    {
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "The herds come home from the summer pastures and are sorted back to their farmers at the Scheidplatz, then the beer tent fills.",
+   "source": "https://www.festivalsindeutschland.de/festival/viehscheid-bad-hindelang",
+   "combine": [
+    "almabtrieb-koenigssee",
+    "almabtrieb-auffach"
+   ]
+  },
+  {
+   "id": "almabtrieb-auffach",
+   "name": "Almabtrieb in Auffach",
+   "localName": "The cattle drive",
+   "place": "Auffach, Wildschönau valley",
+   "city": "Auffach",
+   "region": "Tyrol",
+   "country": "Austria",
+   "lat": 47.433,
+   "lng": 12.033,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "A Saturday in mid to late September (19 September in 2026)",
+   "months": [
+    9
+   ],
+   "typical": {
+    "from": "09-12",
+    "to": "09-30"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "featured": true,
+   "why": "After a summer on the high pastures, the herds walk back down to the valley, the lead cows wearing tall crowns of flowers and ribbons and the biggest bells. The village comes out to meet them, and the afternoon becomes a festival.",
+   "tradition": "The crowns are a thank-you. By custom the herd is only decorated if the summer on the alp passed without an accident to animals or herders. In a year of loss, the cattle come down plain. Seeing the flowers means everyone came home.",
+   "day": [
+    [
+     "Morning",
+     "The herders and cattle set off from the alpine huts. Arrive early to find a spot along the route."
+    ],
+    [
+     "Midday",
+     "The decorated herds reach the village, bells first. Give them room: the cows have right of way."
+    ],
+    [
+     "Afternoon",
+     "Brass music, local cheese and Krapfen, and the whole valley at long tables."
+    ]
+   ],
+   "tips": [
+    "Weather can move the date. Check the village's page the morning of.",
+    "Sturdy shoes: village lanes, meadows and what cows leave behind.",
+    "Dirndl and Lederhosen are welcome, never expected.",
+    "Bring cash for food and the farmers' stalls.",
+    "Getting there: train to Wörgl, then the valley bus. Under two hours from Munich."
+   ],
+   "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
+   "combine": [
+    "almabtrieb-reith",
+    "almabtrieb-fuegen",
+    "almabtrieb-soell",
+    "almabtrieb-koenigssee"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1633616114564-3e39b8845c52?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Sergio Zhukov",
+    "creditUrl": "https://unsplash.com/photos/a-cow-with-a-wreath-of-flowers-on-its-head-UsEearXWyDw",
+    "caption": "A cow crowned with flowers for the walk home"
+   },
+   "pairs": [
+    {
+     "id": "oktoberfest",
+     "note": "Oktoberfest opens in Munich around the same weekends, under 2 hours away."
+    },
+    {
+     "id": "almabtrieb-fuegen",
+     "note": "Fügen holds several drive days, so you can see two in one trip."
+    }
+   ]
+  },
+  {
+   "id": "almabtrieb-reith",
+   "name": "Almabtrieb in Reith im Alpbachtal",
+   "localName": "The cattle drive",
+   "place": "Reith im Alpbachtal",
+   "city": "Reith im Alpbachtal",
+   "region": "Tyrol",
+   "country": "Austria",
+   "lat": 47.4667,
+   "lng": 11.8833,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "Two Saturdays in the second half of September",
+   "months": [
+    9
+   ],
+   "typical": {
+    "from": "09-12",
+    "to": "09-30"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Decorated herds come down through one of Tyrol's prettiest villages, with a farmers' market and music in the square.",
+   "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
+   "combine": [
+    "almabtrieb-auffach",
+    "almabtrieb-fuegen"
+   ]
+  },
+  {
+   "id": "almabtrieb-fuegen",
+   "name": "Almabtrieb in Fügen",
+   "localName": "The cattle drive",
+   "place": "Fügen, Zillertal",
+   "city": "Fügen",
+   "region": "Tyrol",
+   "country": "Austria",
+   "lat": 47.35,
+   "lng": 11.85,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "Several Saturdays from mid-September to early October",
+   "months": [
+    9,
+    10
+   ],
+   "typical": {
+    "from": "09-10",
+    "to": "10-05"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "With several drive days each season, Fügen is the easiest place to plan a trip around an Almabtrieb.",
+   "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
+   "combine": [
+    "almabtrieb-reith",
+    "almabtrieb-auffach"
+   ]
+  },
+  {
+   "id": "almabtrieb-soell",
+   "name": "Almabtrieb in Söll",
+   "localName": "The cattle drive",
+   "place": "Söll, Wilder Kaiser",
+   "city": "Söll",
+   "region": "Tyrol",
+   "country": "Austria",
+   "lat": 47.5039,
+   "lng": 12.1925,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "A Saturday in mid to late September",
+   "months": [
+    9
+   ],
+   "typical": {
+    "from": "09-12",
+    "to": "09-30"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "The herds come down beneath the Wilder Kaiser peaks, followed by a village festival.",
+   "source": "https://www.alpen-guide.de/artikel/almabtriebe-in-tirol-3468",
+   "combine": [
+    "almabtrieb-auffach"
+   ]
+  },
+  {
+   "id": "almabtrieb-koenigssee",
+   "name": "Almabtrieb across the Königssee",
+   "localName": "The cattle drive by boat",
+   "place": "Schönau am Königssee",
+   "city": "Schönau am Königssee",
+   "region": "Berchtesgadener Land, Bavaria",
+   "country": "Germany",
+   "lat": 47.5936,
+   "lng": 12.9844,
+   "type": "folk",
+   "season": "alpine-autumn",
+   "who": "locals",
+   "window": "Early autumn, set by the weather on the alp",
+   "months": [
+    9,
+    10
+   ],
+   "typical": {
+    "from": "09-15",
+    "to": "10-15"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "The pastures can't be reached over land, so the cattle cross the lake by boat to the Seelände landing, then are decorated for the walk home.",
+   "source": "https://www.berchtesgaden.de/region/brauchtum-kultur/almsommer/almabtrieb-koenigssee",
+   "combine": [
+    "viehscheid-bad-hindelang",
+    "almabtrieb-auffach"
+   ]
+  },
+  {
+   "id": "oktoberfest",
+   "name": "Oktoberfest",
+   "localName": "Wiesn",
+   "place": "Theresienwiese",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1316,
+   "lng": 11.5495,
+   "type": "food",
+   "who": "both",
+   "window": "Mid-September to the first Sunday in October",
+   "months": [
+    9,
+    10
+   ],
+   "occurrences": [
+    {
+     "start": "2027-09-18",
+     "end": "2027-10-03",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 6,
+   "why": "The original: brewery tents, brass bands, rides and Bavarian food on the Theresienwiese.",
+   "localTip": "Munich families go at weekday lunchtime, to the smaller tents, with a table booked months ahead. Evenings and weekends belong to the crowds.",
+   "source": "https://www.muenchen.de/fr/evenements/oktoberfest/loktoberfest-2024-munich",
+   "combine": [
+    "wiener-wiesn",
+    "almabtrieb-auffach"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1790318587977-e045e6faf967?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Vivian Arcidiacono",
+    "creditUrl": "https://unsplash.com/photos/men-in-traditional-bavarian-lederhosen-ecIDErBs2T8",
+    "caption": "In Lederhosen at Oktoberfest, Munich"
+   },
+   "booking": {
+    "tickets": "Not needed",
+    "price": "Free entry. A table reservation is free but needs vouchers, usually 2 litres of beer and half a chicken each",
+    "how": "Book directly with a tent, online, in groups of 8–10. Small groups get in without a booking on weekdays.",
+    "opens": "Spring, tent by tent",
+    "link": "https://www.muenchen.de/veranstaltungen/oktoberfest/wiesn-tisch-fuer-2027-reservieren-alle-informationen"
+   },
+   "pairs": [
+    {
+     "id": "wiener-wiesn",
+     "note": "Vienna’s own Wiesn starts as Munich’s ends: about 4 hours by train."
+    },
+    {
+     "id": "almabtrieb-auffach",
+     "note": "Cattle drives in Tyrol the Saturdays before, under 2 hours away."
+    }
+   ]
+  },
+  {
+   "id": "wiener-wiesn",
+   "name": "Wiener Wiesn-Fest",
+   "localName": "Vienna's Wiesn",
+   "place": "Kaiserwiese, Prater",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2165,
+   "lng": 16.396,
+   "type": "music",
+   "who": "locals",
+   "window": "Late September to mid-October, about three weeks",
+   "months": [
+    9,
+    10
+   ],
+   "typical": {
+    "from": "09-24",
+    "to": "10-12"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Vienna's own folk festival: Austrian bands, dirndls and a fraction of Munich's crowds.",
+   "combine": [
+    "oktoberfest"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1687505338690-4ff93f05e95d?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Benjamin Brunner",
+    "creditUrl": "https://unsplash.com/photos/a-woman-in-a-red-and-white-dress-playing-an-accordion-xlGMX-Y47_w",
+    "caption": "Accordion and dirndl"
+   },
+   "pairs": [
+    {
+     "id": "oktoberfest",
+     "note": "Munich’s runs just before, about 4 hours by train."
+    }
+   ]
+  },
+  {
+   "id": "kirchweihdult",
+   "name": "Kirchweihdult",
+   "localName": "Auer Dult in October",
+   "place": "Mariahilfplatz, in the Au",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1275,
+   "lng": 11.5786,
+   "type": "markets",
+   "who": "locals",
+   "window": "Mid-October",
+   "months": [
+    10
+   ],
+   "typical": {
+    "from": "10-14",
+    "to": "10-25"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "The autumn round of the Auer Dult, timed with the old church-fair holiday: pottery, antiques and a wooden carousel.",
+   "source": "https://www.muenchen.de/en/shopping/markets/munich-tradition-auer-dult",
+   "combine": [
+    "maidult"
+   ]
+  },
+  {
+   "id": "leonhardifahrt",
+   "name": "Leonhardifahrt",
+   "localName": "Tölzer Leonhardifahrt",
+   "place": "Up to the Kalvarienberg",
+   "city": "Bad Tölz",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 47.7604,
+   "lng": 11.5577,
+   "type": "faith",
+   "who": "locals",
+   "window": "6 November, the feast of St Leonhard",
+   "months": [
+    11
+   ],
+   "occurrences": [
+    {
+     "start": "2027-11-06",
+     "end": "2027-11-06",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "Decorated horse-drawn wagons, carrying people in traditional dress, climb to the Kalvarienberg chapel to have the horses blessed.",
+   "source": "https://www.festivalsindeutschland.de/festival/toelzer-leonhardifahrt"
+  },
+  {
+   "id": "christkindlmarkt-marienplatz",
+   "name": "Christkindlmarkt at Marienplatz",
+   "localName": "Munich Christkindlmarkt",
+   "place": "Marienplatz",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.1374,
+   "lng": 11.5755,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 24 December",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-20",
+     "end": "2026-12-24",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 3,
+   "why": "One of Germany's oldest Christmas markets, beneath the neo-Gothic town hall.",
+   "localTip": "Munich locals pass through on the way somewhere else. For lingering, they go to Tollwood or the medieval market on Wittelsbacherplatz.",
+   "source": "https://www.muenchen.de/christkindlmarkt",
+   "combine": [
+    "tollwood-winter",
+    "munich-medieval-market"
+   ]
+  },
+  {
+   "id": "tollwood-winter",
+   "name": "Tollwood Winter Festival",
+   "localName": "Tollwood Winterfestival",
+   "place": "Theresienwiese",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.13,
+   "lng": 11.548,
+   "type": "markets",
+   "season": "advent",
+   "who": "locals",
+   "window": "Late November to 31 December",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-24",
+     "end": "2026-12-31",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 1,
+   "why": "The alternative Christmas market: handmade crafts, organic food from around the world, circus shows and a big New Year's Eve party. Entry to the grounds is free.",
+   "source": "https://www.muenchen.de/veranstaltungen/tollwood-winterfestival-2026",
+   "combine": [
+    "christkindlmarkt-marienplatz"
+   ],
+   "booking": {
+    "tickets": "Some parts",
+    "price": "Grounds and most performances free; concerts, theatre and the New Year’s Eve party ticketed",
+    "how": "Tollwood ticket shop or hotline +49 89 38 38 50 0.",
+    "opens": "",
+    "link": "https://tollwood.de/en/faqs-winterfestival"
+   },
+   "pairs": [
+    {
+     "id": "salzburg-christkindlmarkt",
+     "note": "Salzburg is 1.5 hours by train."
+    },
+    {
+     "id": "spittelberg-market",
+     "note": "Carry on to Vienna, 2.5 hours from Salzburg."
+    }
+   ]
+  },
+  {
+   "id": "munich-medieval-market",
+   "name": "Medieval Christmas Market",
+   "localName": "Mittelaltermarkt",
+   "place": "Wittelsbacherplatz",
+   "city": "Munich",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 48.143,
+   "lng": 11.577,
+   "type": "markets",
+   "season": "advent",
+   "who": "locals",
+   "window": "Late November to 23 December",
+   "months": [
+    11,
+    12
+   ],
+   "typical": {
+    "from": "11-23",
+    "to": "12-23"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "Traders in period costume, fire-roasted food and mead, a few streets from Marienplatz.",
+   "combine": [
+    "christkindlmarkt-marienplatz"
+   ]
+  },
+  {
+   "id": "fraueninsel-market",
+   "name": "Christkindlmarkt on the Fraueninsel",
+   "localName": "Inselweihnacht",
+   "place": "Fraueninsel, Chiemsee",
+   "city": "Fraueninsel",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 47.8748,
+   "lng": 12.4238,
+   "type": "markets",
+   "season": "advent",
+   "who": "locals",
+   "window": "First two weekends of Advent, Thursday to Sunday",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2027-11-25",
+     "end": "2027-12-05",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 1,
+   "why": "Reached only by boat, with stalls around the island's Benedictine abbey and along the shore.",
+   "source": "https://www.adac.de/der-adac/regionalclubs/suedbayern/reise-freizeit/besondere-christkindlmaerkte-bayern-inselweihnacht-chiemsee/",
+   "combine": [
+    "salzburg-christkindlmarkt"
+   ],
+   "booking": {
+    "tickets": "Not needed",
+    "price": "Market free; the boat from Prien costs extra",
+    "how": "Take the Chiemsee boat from Prien harbour. Thursdays 15:00–20:00, Friday–Sunday 12:00–20:00.",
+    "opens": "",
+    "link": "https://tourispo.de/attraktion/inselchristkindlmarkt-fraueninsel_preise-und-oeffnungszeiten.html"
+   }
+  },
+  {
+   "id": "spittelberg-market",
+   "name": "Spittelberg Christmas market",
+   "localName": "Weihnachtsmarkt am Spittelberg",
+   "place": "Spittelberg, 7th district",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2032,
+   "lng": 16.355,
+   "type": "markets",
+   "season": "advent",
+   "who": "locals",
+   "window": "Mid-November to 23 December",
+   "months": [
+    11,
+    12
+   ],
+   "typical": {
+    "from": "11-14",
+    "to": "12-23"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 0,
+   "why": "Handmade crafts in the Biedermeier lanes of an old artists' quarter, and where the Viennese meet for punch after work.",
+   "source": "https://www.wien.gv.at/veranstaltungen/weihnachtsmarkt-spittelberg",
+   "combine": [
+    "wiener-christkindlmarkt",
+    "schoenbrunn-market"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1480413258216-ff003d179d65?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Alisa Anton",
+    "creditUrl": "https://unsplash.com/photos/people-walking-on-market-p6glN5iNFMI",
+    "caption": "A Christmas market in Vienna"
+   }
+  },
+  {
+   "id": "wiener-christkindlmarkt",
+   "name": "Wiener Christkindlmarkt",
+   "localName": "Vienna Christmas market",
+   "place": "Rathausplatz",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2108,
+   "lng": 16.3573,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Mid-November to 26 December",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-13",
+     "end": "2026-12-26",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 3,
+   "why": "The grand one, beneath the neo-Gothic City Hall, with the park beside it lit up.",
+   "localTip": "See it lit once. Then do as the Viennese do and meet for punch after work in the lanes of Spittelberg.",
+   "source": "https://www.wien.info/de/aktuell/veranstaltungen/wiener-christkindlmarkt-1001446",
+   "combine": [
+    "spittelberg-market",
+    "schoenbrunn-market"
+   ],
+   "image": {
+    "src": "https://images.unsplash.com/photo-1733991354048-26f6b5eb7e81?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Nenad Kaevik",
+    "creditUrl": "https://unsplash.com/photos/a-large-building-with-a-christmas-light-display-in-front-of-it-CGpNv45t1f8",
+    "caption": "Vienna Christmas Market, Rathausplatz"
+   }
+  },
+  {
+   "id": "schoenbrunn-market",
+   "name": "Christmas market at Schönbrunn",
+   "localName": "Weihnachtsmarkt Schloss Schönbrunn",
+   "place": "Schönbrunn Palace forecourt",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.1847,
+   "lng": 16.3122,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 26 December, then a New Year market",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "typical": {
+    "from": "11-21",
+    "to": "12-26"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Austrian crafts and daily concerts in front of the imperial summer palace.",
+   "combine": [
+    "spittelberg-market"
+   ]
+  },
+  {
+   "id": "salzburg-christkindlmarkt",
+   "name": "Salzburger Christkindlmarkt",
+   "localName": "Salzburg Christmas market",
+   "place": "Domplatz and Residenzplatz",
+   "city": "Salzburg",
+   "region": "Salzburg",
+   "country": "Austria",
+   "lat": 47.798,
+   "lng": 13.0467,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 1 January",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-19",
+     "end": "2027-01-01",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 3,
+   "why": "Stalls fill the two squares beside the cathedral, with the fortress lit up on the hill above.",
+   "localTip": "Come on a weekday evening, then take the bus out to Hellbrunn, where the palace windows become an Advent calendar.",
+   "source": "https://www.salzburg.info/de/veranstaltungen/veranstaltungskalender/salzburger-christkindlmarkt-am-dom-und-residenzplatz_event_42164337",
+   "combine": [
+    "hellbrunn-adventzauber",
+    "wolfgangsee-advent"
+   ],
+   "pairs": [
+    {
+     "id": "wolfgangsee-advent",
+     "note": "An hour by bus to the lakeside villages."
+    },
+    {
+     "id": "spittelberg-market",
+     "note": "Vienna is 2.5 hours by train."
+    }
+   ]
+  },
+  {
+   "id": "hellbrunn-adventzauber",
+   "name": "Hellbrunner Adventzauber",
+   "localName": "Advent at Hellbrunn",
+   "place": "Hellbrunn Palace",
+   "city": "Salzburg",
+   "region": "Salzburg",
+   "country": "Austria",
+   "lat": 47.7629,
+   "lng": 13.0606,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 24 December",
+   "months": [
+    11,
+    12
+   ],
+   "typical": {
+    "from": "11-20",
+    "to": "12-24"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "In the courtyard and park of a 17th-century palace, whose windows become a giant Advent calendar.",
+   "combine": [
+    "salzburg-christkindlmarkt"
+   ]
+  },
+  {
+   "id": "wolfgangsee-advent",
+   "name": "Wolfgangsee Advent",
+   "localName": "Wolfgangseer Advent",
+   "place": "St. Wolfgang, St. Gilgen and Strobl",
+   "city": "St. Wolfgang",
+   "region": "Salzkammergut",
+   "country": "Austria",
+   "lat": 47.739,
+   "lng": 13.448,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to late December",
+   "months": [
+    11,
+    12
+   ],
+   "typical": {
+    "from": "11-20",
+    "to": "12-23"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Three lakeside villages share one Advent, linked by boat, with a giant lantern floating on the lake.",
+   "combine": [
+    "salzburg-christkindlmarkt"
+   ]
+  },
+  {
+   "id": "innsbruck-market",
+   "name": "Innsbruck Old Town Christmas market",
+   "localName": "Christkindlmarkt Altstadt",
+   "place": "Old Town, by the Golden Roof",
+   "city": "Innsbruck",
+   "region": "Tyrol",
+   "country": "Austria",
+   "lat": 47.2686,
+   "lng": 11.3933,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Mid-November to 6 January",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "typical": {
+    "from": "11-15",
+    "to": "01-06"
+   },
+   "occurrences": [],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "Beneath the Golden Roof in the medieval old town, with the Nordkette mountains behind."
+  },
+  {
+   "id": "nuremberg-christkindlesmarkt",
+   "name": "Nürnberger Christkindlesmarkt",
+   "localName": "Nuremberg Christmas market",
+   "place": "Hauptmarkt",
+   "city": "Nuremberg",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 49.454,
+   "lng": 11.0775,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 24 December",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-27",
+     "end": "2026-12-24",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "Opened each year by the Christkind from the church balcony, with Nuremberg gingerbread and finger-sized Rostbratwurst.",
+   "localTip": "Nurembergers go early on weekdays, or skip the Hauptmarkt for the smaller children's market on Hans-Sachs-Platz.",
+   "source": "https://www.nuernberg.de/internet/stadtportal/christkindlesmarkt.html",
+   "combine": [
+    "regensburg-thurn-taxis"
+   ]
+  },
+  {
+   "id": "regensburg-thurn-taxis",
+   "name": "Romantic Christmas market at Thurn und Taxis",
+   "localName": "Romantischer Weihnachtsmarkt",
+   "place": "St. Emmeram Palace",
+   "city": "Regensburg",
+   "region": "Bavaria",
+   "country": "Germany",
+   "lat": 49.0153,
+   "lng": 12.0928,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 23 December",
+   "months": [
+    11,
+    12
+   ],
+   "typical": {
+    "from": "11-25",
+    "to": "12-23"
+   },
+   "occurrences": [],
+   "cost": "ticketed",
+   "family": true,
+   "bookAhead": 2,
+   "why": "In the courtyards of a princely palace, with craftspeople working at their stalls and fire pits to keep warm.",
+   "combine": [
+    "nuremberg-christkindlesmarkt"
+   ],
+   "booking": {
+    "tickets": "Needed",
+    "price": "€9.50 adults, €3.50 ages 6–16, under-6s free (2026)",
+    "how": "Pay at the gate.",
+    "opens": "",
+    "link": ""
+   }
+  },
+  {
+   "id": "dresden-striezelmarkt",
+   "name": "Dresdner Striezelmarkt",
+   "localName": "Striezelmarkt",
+   "place": "Altmarkt",
+   "city": "Dresden",
+   "region": "Saxony",
+   "country": "Germany",
+   "lat": 51.0493,
+   "lng": 13.7381,
+   "type": "markets",
+   "season": "advent",
+   "who": "both",
+   "window": "Late November to 24 December",
+   "months": [
+    11,
+    12
+   ],
+   "occurrences": [
+    {
+     "start": "2026-11-25",
+     "end": "2026-12-24",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "Germany's oldest recorded Christmas market, dating to 1434, named after the Stollen (Striezel) still sold there.",
+   "source": "https://www.dresden.de/media/pdf/wirtschaft/markte/STM-2026-Ausschreibungstext.pdf"
+  },
+  {
+   "id": "coachella",
+   "name": "Coachella",
+   "localName": "Coachella Valley Music and Arts Festival",
+   "place": "Empire Polo Club",
+   "city": "Indio",
+   "region": "California",
+   "country": "United States",
+   "lat": 33.6803,
+   "lng": -116.2378,
+   "type": "music",
+   "who": "both",
+   "window": "Two weekends in mid-April",
+   "months": [
+    4
+   ],
+   "occurrences": [
+    {
+     "start": "2027-04-09",
+     "end": "2027-04-11",
+     "status": "confirmed"
+    },
+    {
+     "start": "2027-04-16",
+     "end": "2027-04-18",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 8,
+   "why": "The desert festival that set the template: big-name headliners, giant art installations and two near-identical weekends in the Coachella Valley.",
+   "localTip": "Stay in Palm Springs or one of the smaller desert towns, and give yourself a day in Joshua Tree, about an hour away, before or after.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "General admission $549–699, VIP $1,249–1,399 (2027, fees included). Camping, parking and shuttles extra",
+    "how": "Passes are sold on coachella.com, with a payment plan.",
+    "opens": "Went on sale 1 May 2026",
+    "link": "https://concerts.consequence.net/articles/coachella-2027-dates-how-to-get-tickets"
+   },
+   "image": {
+    "src": "https://images.unsplash.com/photo-1505224628533-c4fc42c389e0?auto=format&fit=crop&w=1400&q=70",
+    "credit": "Andrew Ruiz",
+    "creditUrl": "https://unsplash.com/photos/group-of-person-standing-on-green-grass-field-ab5jn3Ikj8M",
+    "caption": "Escape Velocity by Poetic Kinetics, Coachella"
+   },
+   "source": "https://concerts.consequence.net/articles/coachella-2027-dates-how-to-get-tickets",
+   "pairs": [
+    {
+     "id": "bay-to-breakers",
+     "note": "A month later in San Francisco. Fly from Palm Springs, or drive the coast in a week."
+    }
+   ]
+  },
+  {
+   "id": "bay-to-breakers",
+   "name": "Bay to Breakers",
+   "localName": "The costume 12K",
+   "place": "From the Embarcadero to Ocean Beach",
+   "city": "San Francisco",
+   "region": "California",
+   "country": "United States",
+   "lat": 37.7694,
+   "lng": -122.4862,
+   "type": "folk",
+   "who": "both",
+   "window": "A Sunday in mid-May",
+   "months": [
+    5
+   ],
+   "occurrences": [
+    {
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "mixed",
+   "family": true,
+   "bookAhead": 3,
+   "why": "A 12K across the city from the bay to the Pacific, run since 1912, where half the field is in costume and the other half is cheering from the pavement.",
+   "localTip": "San Franciscans line the route and turn it into a street party. You don't have to run: pick a spot along Golden Gate Park and watch it go by.",
+   "booking": {
+    "tickets": "Some parts",
+    "price": "Free to watch; runners register online",
+    "how": "Registration on baytobreakers.com.",
+    "opens": "Waitlist open for early entries",
+    "link": "https://www.baytobreakers.com/2027"
+   },
+   "source": "https://www.baytobreakers.com/2027",
+   "pairs": [
+    {
+     "id": "coachella",
+     "note": "A month earlier in the desert, about eight hours' drive south."
+    }
+   ]
+  },
+  {
+   "id": "greek-easter",
+   "name": "Greek Easter",
+   "localName": "Pascha",
+   "place": "Every town and village in Greece",
+   "city": "Corfu",
+   "region": "Ionian Islands",
+   "country": "Greece",
+   "lat": 39.6243,
+   "lng": 19.9217,
+   "type": "faith",
+   "season": "panigiria",
+   "who": "locals",
+   "window": "Orthodox Easter weekend; the date moves each year",
+   "months": [
+    4,
+    5
+   ],
+   "occurrences": [
+    {
+     "start": "2027-04-30",
+     "end": "2027-05-03",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "The biggest feast of the Greek year. Candlelit processions on Good Friday, the midnight \"Christos Anesti\" on Saturday when the whole church lights its candles from one flame, then fireworks, red eggs and lamb on the spit on Sunday.",
+   "tradition": "Easter is when Greeks go home to their village. On Corfu, people throw clay pots from their balconies on Holy Saturday morning to welcome the spring.",
+   "tips": [
+    "Buy a white candle for the midnight service and carry the flame home without letting it go out.",
+    "Crack red eggs with whoever's next to you: the last unbroken egg brings luck.",
+    "Ferries and rooms fill up as Greeks travel home, so book early.",
+    "Shops and offices close from Good Friday to Easter Monday."
+   ],
+   "pairs": [
+    {
+     "id": "agios-georgios-arachova",
+     "note": "Easter Monday 2027 is also St George's Day: drive to Arachova for it."
+    }
+   ]
+  },
+  {
+   "id": "agios-georgios-arachova",
+   "name": "St George's Day in Arachova",
+   "localName": "Panigiri tou Agiou Georgiou",
+   "place": "Arachova, below Mount Parnassus",
+   "city": "Arachova",
+   "region": "Central Greece",
+   "country": "Greece",
+   "lat": 38.48,
+   "lng": 22.585,
+   "type": "faith",
+   "season": "panigiria",
+   "who": "locals",
+   "window": "23 April, or Easter Monday when the 23rd falls before Easter",
+   "months": [
+    4,
+    5
+   ],
+   "occurrences": [
+    {
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 2,
+   "why": "A mountain town's feast for its patron saint: a procession, folk dancing in the square and days of celebration for everyone named George.",
+   "localTip": "In Greece your name day matters more than your birthday. If you meet a Giorgos or a Georgia that day, wish them \"Chronia polla\".",
+   "pairs": [
+    {
+     "id": "greek-easter",
+     "note": "In 2027 it falls on Easter Monday, so you can do both in one trip."
+    }
+   ]
+  },
+  {
+   "id": "metamorfosi-ikaria",
+   "name": "Feast of the Transfiguration",
+   "localName": "Panigiri tis Metamorfosis",
+   "place": "Christos Raches",
+   "city": "Ikaria",
+   "region": "North Aegean",
+   "country": "Greece",
+   "lat": 37.596,
+   "lng": 26.071,
+   "type": "faith",
+   "season": "panigiria",
+   "who": "locals",
+   "window": "6 August, through the night before",
+   "months": [
+    8
+   ],
+   "occurrences": [
+    {
+     "start": "2027-08-06",
+     "end": "2027-08-06",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "One of Ikaria's big summer panigiria: a village feeding everyone who turns up, a band on the square and Ikariotiko dancing until the sun comes up.",
+   "localTip": "On Ikaria the money from food and wine goes back to the village. Eat, drink, dance, and don't look at your watch.",
+   "pairs": [
+    {
+     "id": "panigiri-15-august",
+     "note": "Stay on the island: 15 August is nine days later."
+    }
+   ]
+  },
+  {
+   "id": "sinulog",
+   "name": "Sinulog",
+   "localName": "Fiesta Señor",
+   "place": "Cebu City",
+   "city": "Cebu",
+   "region": "Central Visayas",
+   "country": "Philippines",
+   "lat": 10.2934,
+   "lng": 123.9022,
+   "type": "folk",
+   "who": "both",
+   "window": "Third Sunday of January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 4,
+   "why": "Cebu's feast for the Santo Niño: a dawn procession, then a grand parade of dancers moving to the sinulog's two-steps-forward, one-step-back rhythm.",
+   "localTip": "Go to the fluvial procession and the Mass at the Basilica the day before, when it's still a city's devotion rather than a party.",
+   "pairs": [
+    {
+     "id": "ati-atihan",
+     "note": "Same weekend on Panay. Pick one, or do Ati-Atihan's week first and fly to Cebu."
+    }
+   ]
+  },
+  {
+   "id": "ati-atihan",
+   "name": "Ati-Atihan",
+   "localName": "Feast of the Santo Niño",
+   "place": "Kalibo",
+   "city": "Kalibo",
+   "region": "Aklan",
+   "country": "Philippines",
+   "lat": 11.7066,
+   "lng": 122.3672,
+   "type": "folk",
+   "who": "locals",
+   "window": "A week of festivities ending on the third Sunday of January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-11",
+     "end": "2027-01-17",
+     "status": "expected"
+    }
+   ],
+   "cost": "free",
+   "family": true,
+   "bookAhead": 3,
+   "why": "Called the mother of Philippine festivals: the whole town blackens its face, drums and dances through the streets for a week, and everyone is invited to join in.",
+   "localTip": "The cry is \"Hala bira!\" and there are no spectators: everyone dances. Wear something you don't mind getting soot on.",
+   "pairs": [
+    {
+     "id": "sinulog",
+     "note": "Same weekend in Cebu, an hour's flight away."
+    }
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "title": "Two Wiesns",
+   "when": "Late September to early October",
+   "stops": [
+    "oktoberfest",
+    "wiener-wiesn"
+   ],
+   "note": "Start in Munich, finish in Vienna, about 4 hours apart by train."
+  },
+  {
+   "title": "Cowbells, then beer tents",
+   "when": "Mid to late September",
+   "stops": [
+    "almabtrieb-auffach",
+    "almabtrieb-fuegen",
+    "oktoberfest"
+   ],
+   "note": "Tyrolean cattle drives on Saturdays, Munich during the week."
+  },
+  {
+   "title": "Advent by rail",
+   "when": "Late November to Christmas",
+   "stops": [
+    "tollwood-winter",
+    "salzburg-christkindlmarkt",
+    "spittelberg-market"
+   ],
+   "note": "Munich to Salzburg to Vienna, four hours of trains in all."
+  },
+  {
+   "title": "Three balls, one weekend",
+   "when": "Late January",
+   "stops": [
+    "philharmonic-ball",
+    "kaffeesiederball",
+    "ball-of-sciences"
+   ],
+   "note": "Thursday, Friday and Saturday in Vienna."
+  },
+  {
+   "title": "An Aegean August",
+   "when": "August",
+   "stops": [
+    "metamorfosi-ikaria",
+    "panigiri-15-august"
+   ],
+   "note": "Two of the summer's biggest panigiria, nine days apart."
+  },
+  {
+   "title": "Greek Easter, two feasts",
+   "when": "Easter 2027",
+   "stops": [
+    "greek-easter",
+    "agios-georgios-arachova"
+   ],
+   "note": "In 2027, St George's Day falls on Easter Monday."
+  },
+  {
+   "title": "California in spring",
+   "when": "April to May",
+   "stops": [
+    "coachella",
+    "bay-to-breakers"
+   ],
+   "note": "The desert in April, San Francisco in May."
+  },
+  {
+   "title": "Santo Niño weekend",
+   "when": "Mid-January",
+   "stops": [
+    "ati-atihan",
+    "sinulog"
+   ],
+   "note": "A week dancing in Kalibo, or the parade in Cebu."
+  }
+ ]
 }
