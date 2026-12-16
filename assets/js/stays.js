@@ -14,8 +14,9 @@
     document.getElementById('stays').innerHTML = stays.map(function (s) {
       var evs = s.events.map(function (k) { return byId[k]; }).filter(Boolean);
       var lead = evs[0];
-      var art = LA.poster({ id: s.id, type: lead.type, lat: lead.lat, lng: lead.lng, name: s.title }, data,
-        { tag: '<span class="tag">' + esc(s.length) + '</span>', title: false });
+      var art = LA.poster({ id: s.id, type: lead.type, image: s.image, name: s.title }, data,
+        { tag: '<span class="tag">' + esc(s.length) + '</span>', right: '', title: false }) +
+        (s.image ? '<p class="credit-line">' + esc(s.image.caption || '') + ' · ' + LA.credit(s.image) + '</p>' : '');
       return '<section class="stay" id="' + s.id + '"><div class="wrap">' +
         '<div class="stay-top"><div class="reveal">' +
         '<p class="kicker">' + esc(s.place) + '</p>' +

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Local Almanac — festivals the locals go to</title>
 <meta name="description" content="A calendar of festivals, feasts and seasonal rituals that locals actually go to, for people who can work from anywhere.">
-<meta name="theme-color" content="#0F2118">
+<meta name="theme-color" content="#10313B">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/big-shoulders-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -26,13 +26,14 @@
 </header>
 
 <main id="main">
-  <section class="hero grain">
-    <div class="hero-topo" id="heroTopo"></div>
+  <section class="hero">
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1564452879279-03d854bd2401?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Dancers in the street at the Sandugo festival, Bohol, Philippines" fetchpriority="high"></div>
+    <p class="photo-credit">Sandugo festival, Bohol · Photo: <a href="https://unsplash.com/photos/people-dancing-on-street-xVRbR2Wcw_g" target="_blank" rel="noopener">Bryan Agua</a> / Unsplash</p>
     <div class="wrap hero-inner">
       <p class="kicker coords" id="heroDate">&nbsp;</p>
       <h1 class="display"><span class="line"><span>Go where</span></span><span class="line"><span>the town</span></span><span class="line"><span><em>goes out.</em></span></span></h1>
       <div class="hero-row">
-        <p class="lede">Festivals, feasts and seasonal rituals that locals actually turn up for. Chosen and date-checked for people who can work from anywhere, and would rather plan a trip around a moment than a monument.</p>
+        <p class="lede">Festivals, feasts and seasonal rituals that locals actually turn up for, with the dates checked, the tickets explained and the next stop suggested. For people who can work from anywhere and would rather plan a trip around a moment than a monument.</p>
         <form class="finder" action="explore.html" method="get">
           <label><span>When</span><select name="when" id="fWhen"><option value="now">On right now</option><option value="30d">Next 30 days</option><option value="">Any time</option></select></label>
           <label><span>Where</span><select name="country" id="fWhere"><option value="">Anywhere</option></select></label>
@@ -60,6 +61,16 @@
     </div>
   </section>
 
+  <section class="section section-sea">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2">Two stops,<br><span class="serif-em">one trip</span></h2>
+        <p>Festivals that line up in time and place, so one flight covers two or three. Oktoberfest, then Vienna's own Wiesn; a cattle drive, then the beer tents.</p>
+      </div>
+      <div class="routes" id="routes"></div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <div class="section-head">
@@ -70,11 +81,11 @@
     </div>
   </section>
 
-  <section class="section section-dark grain">
+  <section class="section section-dark">
     <div class="wrap localway">
       <div class="localway-head">
-        <p class="kicker" style="color:var(--signal)">Locals &amp; visitors</p>
-        <h2 class="h2" style="margin-top:14px">Famous,<br>but still <span class="serif-em" style="color:var(--signal)">theirs</span></h2>
+        <p class="kicker" style="color:var(--sun)">Locals &amp; visitors</p>
+        <h2 class="h2" style="margin-top:14px">Famous,<br>but still <span class="serif-em" style="color:var(--sun)">theirs</span></h2>
         <p class="lede" style="color:var(--muted-dark);margin-top:24px">Some events draw the whole world. Locals still go, just differently. Here's how the town does it.</p>
       </div>
       <ul class="localway-list" id="localway"></ul>
