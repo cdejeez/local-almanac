@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "types": {
   "folk": "Folk & custom",
   "food": "Food & drink",
@@ -75,8 +75,8 @@
   },
   {
    "id": "kaffeesiederball",
-   "name": "Kaffeesiederball",
-   "localName": "The coffee house owners' ball",
+   "name": "Coffee House Owners’ Ball",
+   "localName": "Kaffeesiederball",
    "place": "Hofburg",
    "city": "Vienna",
    "region": "Vienna",
@@ -115,7 +115,7 @@
     "tickets": "Needed",
     "price": "€210",
     "how": "Online at kaffeesiederball.at, released in contingents through the autumn.",
-    "opens": "Autumn before the ball",
+    "opens": "Online allocation for 2027 sold out",
     "link": "https://www.kaffeesiederball.at/en/"
    },
    "pairs": [
@@ -127,7 +127,8 @@
      "id": "ball-of-sciences",
      "note": "The night after."
     }
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "ball-of-sciences",
@@ -167,7 +168,8 @@
     "how": "Online shop, no reservations. Dress code allows gowns, tails, tuxedos, cocktail dresses or a black suit, with no gender rules.",
     "opens": "9 November 2026",
     "link": "https://www.wissenschaftsball.at/en/faq/"
-   }
+   },
+   "insider": true
   },
   {
    "id": "opera-ball",
@@ -239,7 +241,8 @@
    "why": "The women who run the market stalls close the carnival season with a costumed dance among the stalls.",
    "combine": [
     "starkbierzeit"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "starkbierzeit",
@@ -269,7 +272,8 @@
    "why": "Munich's \"fifth season\": strong Lenten beers poured in the old brewery halls, opened with a televised roast of politicians at the Nockherberg.",
    "combine": [
     "tanz-der-marktweiber"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "hanami",
@@ -372,7 +376,8 @@
    "combine": [
     "fruehlingsfest",
     "maibaum"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "maibaum",
@@ -404,7 +409,8 @@
    "localTip": "Ask the local parish or Rathaus which villages are raising a new pole this year. Not every village does it every year.",
    "combine": [
     "maidult"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "pahiyas",
@@ -465,7 +471,8 @@
    "why": "The procession crosses the water in flower-decked boats, with villagers in traditional dress.",
    "combine": [
     "maibaum"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "landshuter-hochzeit",
@@ -606,7 +613,8 @@
    "why": "Thousands dance in traditional dress in the English Garden before breakfast, as Munich's cooks and household staff once did before work.",
    "combine": [
     "tollwood-summer"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "panigiri-15-august",
@@ -674,7 +682,8 @@
    "cost": "free",
    "family": true,
    "bookAhead": 2,
-   "why": "Bavaria's second-largest folk festival, with beer tents and rides, and a crowd that is almost entirely from the region."
+   "why": "Bavaria's second-largest folk festival, with beer tents and rides, and a crowd that is almost entirely from the region.",
+   "insider": true
   },
   {
    "id": "viehscheid-bad-hindelang",
@@ -708,7 +717,8 @@
    "combine": [
     "almabtrieb-koenigssee",
     "almabtrieb-auffach"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "almabtrieb-auffach",
@@ -781,7 +791,8 @@
      "id": "almabtrieb-fuegen",
      "note": "Fügen holds several drive days, so you can see two in one trip."
     }
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "almabtrieb-reith",
@@ -910,7 +921,8 @@
    "combine": [
     "viehscheid-bad-hindelang",
     "almabtrieb-auffach"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "oktoberfest",
@@ -1010,7 +1022,8 @@
      "id": "oktoberfest",
      "note": "Munich’s runs just before, about 4 hours by train."
     }
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "kirchweihdult",
@@ -1040,7 +1053,8 @@
    "source": "https://www.muenchen.de/en/shopping/markets/munich-tradition-auer-dult",
    "combine": [
     "maidult"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "leonhardifahrt",
@@ -1069,7 +1083,8 @@
    "family": true,
    "bookAhead": 0,
    "why": "Decorated horse-drawn wagons, carrying people in traditional dress, climb to the Kalvarienberg chapel to have the horses blessed.",
-   "source": "https://www.festivalsindeutschland.de/festival/toelzer-leonhardifahrt"
+   "source": "https://www.festivalsindeutschland.de/festival/toelzer-leonhardifahrt",
+   "insider": true
   },
   {
    "id": "christkindlmarkt-marienplatz",
@@ -1187,7 +1202,8 @@
    "why": "Traders in period costume, fire-roasted food and mead, a few streets from Marienplatz.",
    "combine": [
     "christkindlmarkt-marienplatz"
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "fraueninsel-market",
@@ -1228,7 +1244,8 @@
     "how": "Take the Chiemsee boat from Prien harbour. Thursdays 15:00–20:00, Friday–Sunday 12:00–20:00.",
     "opens": "",
     "link": "https://tourispo.de/attraktion/inselchristkindlmarkt-fraueninsel_preise-und-oeffnungszeiten.html"
-   }
+   },
+   "insider": true
   },
   {
    "id": "spittelberg-market",
@@ -1267,7 +1284,8 @@
     "credit": "Alisa Anton",
     "creditUrl": "https://unsplash.com/photos/people-walking-on-market-p6glN5iNFMI",
     "caption": "A Christmas market in Vienna"
-   }
+   },
+   "insider": true
   },
   {
    "id": "wiener-christkindlmarkt",
@@ -1760,7 +1778,8 @@
      "id": "greek-easter",
      "note": "In 2027 it falls on Easter Monday, so you can do both in one trip."
     }
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "metamorfosi-ikaria",
@@ -1796,7 +1815,8 @@
      "id": "panigiri-15-august",
      "note": "Stay on the island: 15 August is nine days later."
     }
-   ]
+   ],
+   "insider": true
   },
   {
    "id": "sinulog",
@@ -1866,7 +1886,288 @@
      "id": "sinulog",
      "note": "Same weekend in Cebu, an hour's flight away."
     }
-   ]
+   ],
+   "insider": true
+  },
+  {
+   "id": "zuckerbaeckerball",
+   "name": "Confectioners’ Ball",
+   "localName": "Zuckerbäckerball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "Mid-January, opening the new year’s season",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Vienna’s pastry chefs open the new year’s ball season in the imperial palace, with their cakes and Mehlspeisen as much a part of the night as the waltz.",
+   "localTip": "One of the first balls to sell out. Locals buy on the first morning of sales in late October.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "€160 entry (2027)",
+    "how": "Online shop on zuckerbaeckerball.com.",
+    "opens": "Sales opened 27 October 2026; very few tickets left",
+    "link": "https://www.zuckerbaeckerball.com"
+   },
+   "source": "https://www.zuckerbaeckerball.com",
+   "combine": []
+  },
+  {
+   "id": "blumenball",
+   "name": "Flower Ball",
+   "localName": "Blumenball der Wiener Stadtgärten",
+   "place": "City Hall",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2108,
+   "lng": 16.3573,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "A Friday in mid-January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 2,
+   "why": "The city’s own gardeners fill City Hall with around 100,000 blooms for one night: the best-dressed ballroom of the season, and one of the more relaxed and affordable balls.",
+   "localTip": "Tickets are sold only through Wien Ticket, so skip resale sites. Order a flower-themed supper platter with your ticket and keep the table.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "€130 entry (€90 reduced); seat in the Festsaal €210",
+    "how": "Only via Wien Ticket, online or at the Wien Ticket pavilion by the State Opera.",
+    "opens": "Sales opened 11 November 2026",
+    "link": "https://www.wien.gv.at/blumenball"
+   },
+   "source": "https://www.wien.gv.at/blumenball",
+   "combine": []
+  },
+  {
+   "id": "jaegerball",
+   "name": "Hunters’ Ball",
+   "localName": "Jägerball · Ball vom Grünen Kreuz",
+   "place": "Hofburg and the Spanish Riding School",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2073,
+   "lng": 16.3668,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "The last Monday of January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-25",
+     "end": "2027-01-25",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Tracht instead of tails: around 5,000 guests in festive dirndls and loden fill the Hofburg and the Spanish Riding School. Always on the last Monday of January.",
+   "localTip": "You don’t need a hunting licence, just the right clothes. Dirndls should cover the knee; men wear a Trachten suit or hunting tuxedo.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "2027 prices not yet published",
+    "how": "Through the Verein Grünes Kreuz.",
+    "opens": "",
+    "link": "https://www.verein-grueneskreuz.at"
+   },
+   "source": "https://www.wien.info/de/aktuell/veranstaltungen/102-jagerball-2025-1045924",
+   "combine": []
+  },
+  {
+   "id": "aerzteball",
+   "name": "Doctors’ Ball",
+   "localName": "Wiener Ärzteball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "A Saturday in late January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-30",
+     "end": "2027-01-30",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Vienna’s medical profession celebrates its 75th ball in 2027: a classic Hofburg night with a debutante opening and a quadrille at midnight.",
+   "localTip": "A jubilee year, so expect it to be fuller than usual. Book a table if you want somewhere to sit after midnight.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "See the ball’s site",
+    "how": "Tickets and tables via aerzteball.at.",
+    "opens": "Regular sales from September 2026",
+    "link": "https://www.aerzteball.at"
+   },
+   "source": "https://www.regionalsuche.at/wiener-ballsaison-ballkalender-tipps/",
+   "combine": []
+  },
+  {
+   "id": "juristenball",
+   "name": "Lawyers’ Ball",
+   "localName": "Juristenball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "Carnival Saturday",
+   "months": [
+    2
+   ],
+   "occurrences": [
+    {
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Held on Carnival Saturday, with a new theme each year (2027: “Dancing Queen”) and a younger crowd than you’d expect: there’s a club floor alongside the waltz.",
+   "localTip": "It has sold out months ahead in recent years. Under-27s get a much cheaper youth ticket.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "From €190, youth (up to 26) from €70 (2026 prices); includes the club floor",
+    "how": "Online at juristenball.at, with optional table seats.",
+    "opens": "Early-bird sales open",
+    "link": "https://www.juristenball.at"
+   },
+   "source": "https://www.wien.info/en/now-on/events/ball-of-the-legal-professionls-2023-1052324",
+   "combine": []
+  },
+  {
+   "id": "rudolfina-redoute",
+   "name": "Rudolfina Redoute",
+   "localName": "Masked ball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "Carnival Monday",
+   "months": [
+    2
+   ],
+   "occurrences": [
+    {
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Austria’s great masked ball, held on Carnival Monday in the Hofburg. By tradition women come masked and choose their own dance partners until midnight.",
+   "localTip": "Bring a proper mask, not a party-shop one. It sells out fast, so set a reminder for the presale.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "See the ball’s site",
+    "how": "Presale through the Rudolfina-Redoute.",
+    "opens": "Presale opened 1 October 2026",
+    "link": "https://www.vienna.at/tickets-for-the-rudolfina-redoute-are-available-from-thursday/10504211"
+   },
+   "source": "https://www.vienna.at/tickets-for-the-rudolfina-redoute-are-available-from-thursday/10504211",
+   "combine": []
+  },
+  {
+   "id": "steirerball",
+   "name": "Styrian Ball",
+   "localName": "Steirerball",
+   "place": "Hofburg",
+   "city": "Vienna",
+   "region": "Vienna",
+   "country": "Austria",
+   "lat": 48.2065,
+   "lng": 16.3655,
+   "type": "music",
+   "season": "balls",
+   "who": "locals",
+   "insider": true,
+   "window": "Early January",
+   "months": [
+    1
+   ],
+   "occurrences": [
+    {
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "status": "confirmed"
+    }
+   ],
+   "cost": "ticketed",
+   "family": false,
+   "bookAhead": 3,
+   "why": "Styria comes to Vienna: dirndls, Styrian music and the first big Hofburg ball of the new year.",
+   "localTip": "Sold out for 2027 earlier than ever. The 2028 ball is on 14 January, with tickets from summer 2027.",
+   "booking": {
+    "tickets": "Needed",
+    "price": "Sold out for 2027",
+    "how": "Tickets for 2028 go on sale in summer 2027.",
+    "opens": "Summer 2027 (for 14 January 2028)",
+    "link": "https://www.vienna.at/steirerball-2027-sold-out-earlier-than-ever-before/11663057"
+   },
+   "source": "https://www.vienna.at/steirerball-2027-sold-out-earlier-than-ever-before/11663057",
+   "combine": []
   }
  ],
  "routes": [
@@ -1944,6 +2245,26 @@
     "sinulog"
    ],
    "note": "A week dancing in Kalibo, or the parade in Cebu."
+  }
+ ],
+ "collections": [
+  {
+   "id": "vienna-balls",
+   "title": "Vienna’s other ball season",
+   "kicker": "Off the usual list",
+   "intro": "Around 450 balls take place in Vienna every winter. Visitors know the Opera Ball; the Viennese go to the ones thrown by the city’s confectioners, gardeners, hunters, doctors and lawyers.",
+   "events": [
+    "steirerball",
+    "zuckerbaeckerball",
+    "blumenball",
+    "kaffeesiederball",
+    "ball-of-sciences",
+    "jaegerball",
+    "aerzteball",
+    "juristenball",
+    "rudolfina-redoute"
+   ],
+   "source": "https://www.wien.info/en/music-stage-shows/dance/ball-season-340214"
   }
  ]
 }

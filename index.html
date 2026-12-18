@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Local Almanac — festivals the locals go to</title>
-<meta name="description" content="A calendar of festivals, feasts and seasonal rituals that locals actually go to, for people who can work from anywhere.">
+<meta name="description" content="Festivals, feasts and seasonal rituals that locals actually go to, for people who can work from anywhere.">
 <meta name="theme-color" content="#10313B">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,9 +18,8 @@
     <a class="brand" href="index.html"><img class="brand-mark" src="assets/img/mark.svg" alt=""><span class="brand-name">The Local Almanac</span></a>
     <nav class="nav" aria-label="Main">
       <a href="explore.html?when=now"><span class="live-dot"></span>On now</a>
-      <a href="explore.html">Explore</a>
-      <a href="stays.html">Stay a month+</a>
-      <a class="btn btn-signal btn-small" href="#letter">The letter</a>
+      <a href="explore.html">Calendar</a>
+      <a href="stays.html">Stay a month</a>
     </nav>
   </div>
 </header>
@@ -30,101 +29,67 @@
     <div class="hero-photo"><img src="https://images.unsplash.com/photo-1564452879279-03d854bd2401?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Dancers in the street at the Sandugo festival, Bohol, Philippines" fetchpriority="high"></div>
     <p class="photo-credit">Sandugo festival, Bohol · Photo: <a href="https://unsplash.com/photos/people-dancing-on-street-xVRbR2Wcw_g" target="_blank" rel="noopener">Bryan Agua</a> / Unsplash</p>
     <div class="wrap hero-inner">
-      <p class="kicker coords" id="heroDate">&nbsp;</p>
-      <h1 class="display"><span class="line"><span>Go where</span></span><span class="line"><span>the town</span></span><span class="line"><span><em>goes out.</em></span></span></h1>
-      <div class="hero-row">
-        <p class="lede">Festivals, feasts and seasonal rituals that locals actually turn up for, with the dates checked, the tickets explained and the next stop suggested. For people who can work from anywhere and would rather plan a trip around a moment than a monument.</p>
-        <form class="finder" action="explore.html" method="get">
-          <label><span>When</span><select name="when" id="fWhen"><option value="now">On right now</option><option value="30d">Next 30 days</option><option value="">Any time</option></select></label>
-          <label><span>Where</span><select name="country" id="fWhere"><option value="">Anywhere</option></select></label>
-          <label><span>What</span><select name="type" id="fWhat"><option value="">Everything</option></select></label>
-          <button class="btn btn-signal" type="submit">Find <span class="arrow" aria-hidden="true">→</span></button>
-        </form>
+      <h1 class="display rise">Go where the town <em>goes out.</em></h1>
+      <p class="lede rise d1">Festivals, feasts and traditions that locals actually turn up for, with the dates checked and the tickets explained.</p>
+      <div class="picker rise d2">
+        <p id="pickLabel">When can you go?</p>
+        <nav class="pills" id="pick" aria-labelledby="pickLabel"></nav>
       </div>
-    </div>
-  </section>
-
-  <div class="ticker" id="ticker" aria-label="On now"></div>
-
-  <section class="section section-dark" id="now">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="h2"><span class="bignum" id="nowCount">0</span> on right now</h2>
-        <div class="rail-btns"><button class="icon-btn" data-rail="nowRail" data-dir="-1" aria-label="Scroll back">←</button><button class="icon-btn" data-rail="nowRail" data-dir="1" aria-label="Scroll on">→</button></div>
-      </div>
-      <div class="rail" id="nowRail"></div>
-      <div class="section-head" style="margin-top:72px">
-        <h2 class="h2">Coming up</h2>
-        <p>The next eight weeks, soonest first. Book ahead where the card says so.</p>
-      </div>
-      <div class="rail" id="soonRail"></div>
-    </div>
-  </section>
-
-  <section class="section section-sea">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="h2">Two stops,<br><span class="serif-em">one trip</span></h2>
-        <p>Festivals that line up in time and place, so one flight covers two or three. Oktoberfest, then Vienna's own Wiesn; a cattle drive, then the beer tents.</p>
-      </div>
-      <div class="routes" id="routes"></div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="h2">The year,<br><span class="serif-em">month by month</span></h2>
-        <p>Free in late September? Start with the month, then pick the place. Every tile opens the full calendar for that month.</p>
+        <div><p class="kicker" id="nowKicker">Happening now</p><h2 class="h2" id="nowTitle">On right now</h2></div>
+        <a class="more" id="nowMore" href="explore.html?when=now">See all <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-      <div class="months" id="months"></div>
+      <div class="grid" id="nowGrid"></div>
     </div>
   </section>
 
   <section class="section section-dark">
-    <div class="wrap localway">
-      <div class="localway-head">
-        <p class="kicker" style="color:var(--sun)">Locals &amp; visitors</p>
-        <h2 class="h2" style="margin-top:14px">Famous,<br>but still <span class="serif-em" style="color:var(--sun)">theirs</span></h2>
-        <p class="lede" style="color:var(--muted-dark);margin-top:24px">Some events draw the whole world. Locals still go, just differently. Here's how the town does it.</p>
-      </div>
-      <ul class="localway-list" id="localway"></ul>
-    </div>
+    <div class="wrap feature" id="feature"></div>
   </section>
 
-  <section class="section section-bone">
+  <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="h2">Stay a month.<br><span class="serif-em">Live the season.</span></h2>
-        <p>For when you can take your laptop with you: where to base yourself, how the weeks run, and the things only people who stay find out.</p>
+        <div><p class="kicker">Two stops, one trip</p><h2 class="h2">Make it a trip</h2><p class="lede">Festivals that line up in time and place, so one journey covers two or three.</p></div>
+        <button class="btn" type="button" id="allTrips">See all trips</button>
       </div>
-      <div class="stays-grid" id="staysTeaser"></div>
-      <p style="margin-top:32px"><a class="btn btn-ink" href="stays.html">All month-long guides <span class="arrow" aria-hidden="true">→</span></a></p>
+      <div class="trips" id="trips"></div>
     </div>
   </section>
 
-  <section class="section" id="letter">
-    <div class="wrap letter">
-      <div>
-        <h2 class="h2">One letter<br>a month</h2>
-        <p class="lede" style="margin-top:20px">What's worth travelling for six weeks from now, with the dates confirmed since the last one.</p>
+  <section class="section section-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker">For remote workers</p><h2 class="h2">Stay a month</h2><p class="lede">Where to base yourself, how the weeks run, and what only people who stay find out.</p></div>
+        <a class="more" href="stays.html">All guides <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-      <div>
-        <form id="letterForm" novalidate>
-          <label class="sr-only" for="email">Email address</label>
-          <input id="email" type="email" placeholder="you@anywhere.com" autocomplete="email" required>
-          <button class="btn btn-signal" type="submit">Subscribe</button>
-        </form>
-        <p class="form-note" id="letterNote" role="status"></p>
-      </div>
+      <div class="stay-cards" id="stays"></div>
     </div>
   </section>
 </main>
 
-<footer class="site-foot">
+<footer class="site-foot" id="letter">
   <div class="wrap">
-    <div><span class="brand-name">The Local Almanac</span><p>Festivals the locals go to. Dates checked against organisers.</p></div>
-    <div><p><a href="explore.html">Explore</a> · <a href="stays.html">Stay a month+</a> · <a href="https://github.com/cdejeez/local-almanac">Source on GitHub</a></p><p id="updated"></p></div>
+    <div class="foot-top">
+      <div><h2 class="h2">One letter a month</h2><p>What's worth travelling for six weeks from now, with newly confirmed dates.</p></div>
+      <div>
+        <form class="letter" id="letterForm" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="you@anywhere.com" autocomplete="email">
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <p class="form-note" id="letterNote" role="status"></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="brand-name">The Local Almanac</span>
+      <span><a href="explore.html">Calendar</a> · <a href="stays.html">Stay a month</a> · <a href="https://github.com/cdejeez/local-almanac">Source</a> · <span id="updated"></span></span>
+    </div>
   </div>
 </footer>
 <script src="assets/js/common.js"></script>

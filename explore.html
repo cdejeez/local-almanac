@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Explore — The Local Almanac</title>
-<meta name="description" content="Filter festivals and seasonal traditions by date, place and type. See what's on now.">
+<title>Calendar — The Local Almanac</title>
+<meta name="description" content="What's on, month by month: festivals and traditions locals go to, filtered by place, type and date.">
 <meta name="theme-color" content="#10313B">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,78 +19,47 @@
     <a class="brand" href="index.html"><img class="brand-mark" src="assets/img/mark.svg" alt=""><span class="brand-name">The Local Almanac</span></a>
     <nav class="nav" aria-label="Main">
       <a href="explore.html?when=now"><span class="live-dot"></span>On now</a>
-      <a href="explore.html">Explore</a>
-      <a href="stays.html">Stay a month+</a>
-      <a class="btn btn-signal btn-small" href="index.html#letter">The letter</a>
+      <a href="explore.html">Calendar</a>
+      <a href="stays.html">Stay a month</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <section class="page-head">
-    <div class="hero-topo" id="headTopo"></div>
-    <div class="wrap">
-      <p class="kicker" style="color:var(--sun)" id="todayLine">&nbsp;</p>
-      <h1 class="display">Explore</h1>
-    </div>
+  <section class="wrap page-head">
+    <h1 class="display">The calendar</h1>
+    <p class="lede">Pick when you're free, then narrow it down. Insider picks are the ones you'd normally need a local to find.</p>
   </section>
 
-  <div class="wrap explore">
-    <div class="scrim" id="scrim"></div>
-    <aside class="filters" id="filters" aria-label="Filters">
-      <button class="btn btn-small filters-close" type="button" id="closeFilters">Close filters</button>
-      <div class="fgroup">
-        <h2><label for="q">Search</label></h2>
-        <div class="field" style="margin-top:0"><input id="q" type="search" placeholder="Event, town, tradition…"></div>
+  <div class="cal-controls">
+    <div class="wrap">
+      <div class="cal-row"><div class="pills light" id="when" role="group" aria-label="When"></div></div>
+      <div class="cal-row">
+        <label class="sr-only" for="country">Where</label>
+        <select class="select" id="country"><option value="">Anywhere</option></select>
+        <label class="sr-only" for="type">What</label>
+        <select class="select" id="type"><option value="">Every kind of event</option></select>
+        <label class="toggle"><input type="checkbox" id="insider">Insider picks</label>
+        <label class="toggle"><input type="checkbox" id="free">Free</label>
+        <span class="spacer"></span>
+        <div class="seg" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       </div>
-      <div class="fgroup">
-        <h2>When</h2>
-        <div class="chips" id="whenChips"></div>
-        <div class="chips chips-months" id="monthChips" style="margin-top:10px"></div>
-        <div class="dates">
-          <label class="field">From<input type="date" id="from"></label>
-          <label class="field">To<input type="date" id="to"></label>
-        </div>
-      </div>
-      <div class="fgroup">
-        <h2>Where</h2>
-        <div class="chips" id="countryChips"></div>
-        <label class="field">Town or city<select id="city"><option value="">Any</option></select></label>
-      </div>
-      <div class="fgroup">
-        <h2>What</h2>
-        <div class="chips" id="typeChips"></div>
-      </div>
-      <div class="fgroup">
-        <h2>Good to know</h2>
-        <label class="switch">Mostly locals only<input type="checkbox" id="locals"></label>
-        <label class="switch">Free to attend<input type="checkbox" id="free"></label>
-        <label class="switch">Family-friendly<input type="checkbox" id="family"></label>
-      </div>
-      <div class="fgroup"><button class="btn btn-small" type="button" id="clear">Clear all filters</button></div>
-    </aside>
-
-    <div>
-      <div class="results-bar">
-        <p class="results-count" id="count" aria-live="polite">&nbsp;</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
-          <button class="btn btn-small filters-toggle" type="button" id="openFilters">Filters</button>
-          <label class="sr-only" for="sort">Sort</label>
-          <select id="sort" class="chip" style="padding-right:10px"><option value="soon">Soonest first</option><option value="az">A to Z</option></select>
-          <div class="seg" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
-        </div>
-      </div>
-      <div class="active-filters" id="active"></div>
-      <div class="results" id="results"></div>
-      <div class="map" id="map" hidden></div>
     </div>
+  </div>
+
+  <div class="wrap">
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+    <div id="results"></div>
+    <div class="map" id="map" hidden></div>
   </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <div><span class="brand-name">The Local Almanac</span><p>Festivals the locals go to. Dates checked against organisers.</p></div>
-    <div><p><a href="index.html">Home</a> · <a href="stays.html">Stay a month+</a> · <a href="https://github.com/cdejeez/local-almanac">Source on GitHub</a></p></div>
+    <div class="foot-bottom" style="padding-top:0">
+      <span class="brand-name">The Local Almanac</span>
+      <span><a href="index.html">Home</a> · <a href="stays.html">Stay a month</a> · <a href="https://github.com/cdejeez/local-almanac">Source</a></span>
+    </div>
   </div>
 </footer>
 <script src="assets/vendor/leaflet/leaflet.js"></script>
